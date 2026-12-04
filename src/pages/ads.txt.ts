@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { ADSENSE_ID, MEDIAVINE_LIVE, EZOIC_LIVE, EZOIC_ADSTXT_MANAGER_ID } from '../lib/monetization';
+import { MEDIAVINE_LIVE, EZOIC_LIVE, EZOIC_ADSTXT_MANAGER_ID } from '../lib/monetization';
 
 /**
  * ads.txt — the IAB authorised-sellers file.
@@ -13,15 +13,16 @@ import { ADSENSE_ID, MEDIAVINE_LIVE, EZOIC_LIVE, EZOIC_ADSTXT_MANAGER_ID } from 
  *
  * Mediavine maintains its own longer list — when you go live with them, take
  * the file contents from your Mediavine dashboard and add them here.
+ *
+ * NOTE, 2026-12-04: this route is generated but no longer served. Cloudflare
+ * answers /ads.txt with a 301 to Ezoic's Ads.txt Manager, because Ezoic's
+ * verifier checks for the redirect rather than reading the file. See
+ * docs/dns-cloudflare.md. It is kept because the redirect is one dashboard
+ * toggle away from being removed, and a site with no ads.txt route at all
+ * would then be silently unsellable.
  */
 export const GET: APIRoute = () => {
   const lines: string[] = [];
-
-  if (ADSENSE_ID) {
-    const pub = ADSENSE_ID.replace(/^ca-/, ''); // ads.txt wants pub-…, not ca-pub-…
-    lines.push('# Google AdSense');
-    lines.push(`google.com, ${pub}, DIRECT, f08c47fec0942fa0`);
-  }
 
   if (EZOIC_LIVE) {
     // Ezoic's list is read from a committed file, not fetched here. Ezoic's own
@@ -52,7 +53,7 @@ export const GET: APIRoute = () => {
 
   if (lines.length === 0) {
     lines.push('# No ad network configured yet.');
-    lines.push('# Set ADSENSE_ID (and AD_NETWORK) in src/lib/monetization.ts and this');
+    lines.push('# Set AD_NETWORK in src/lib/monetization.ts and this');
     lines.push('# file will populate automatically on the next build.');
   }
 

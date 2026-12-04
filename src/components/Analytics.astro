@@ -3,9 +3,10 @@
  * Analytics, consent and ad-network loading. Renders in <head>.
  *
  * ORDER MATTERS AND IS NOT NEGOTIABLE:
+ *   0. Ezoic (its own CMP first, then its header script) — Ezoic requires it
+ *      ahead of everything, and it is the only CMP on the site
  *   1. Consent Mode v2 defaults  ← must run BEFORE anything Google loads
- *   2. The CMP
- *   3. gtag.js / ad network
+ *   2. gtag.js / ad network
  *
  * If the defaults don't run first, Google's tags fire with unset consent and
  * you get exactly the violation the CMP was meant to prevent. That's why this
@@ -15,10 +16,10 @@
  * unconfigured site emits nothing at all.
  */
 import {
-  GA4_ID, ADSENSE_ID, MEDIAVINE_ID,
-  ANALYTICS_LIVE, ADSENSE_LIVE, MEDIAVINE_LIVE, TRACKING_LIVE,
+  GA4_ID, MEDIAVINE_ID,
+  ANALYTICS_LIVE, MEDIAVINE_LIVE, TRACKING_LIVE,
   GROW_SITE_ID, GROW_LIVE,
-  GOOGLE_CMP_LIVE, CHILD_DIRECTED, EZOIC_LIVE,
+  CHILD_DIRECTED, EZOIC_LIVE,
 } from '../lib/monetization';
 
 /** EEA + UK + Switzerland. Consent is denied by default in these regions and
@@ -80,14 +81,10 @@ const CONSENT_REGIONS = [
       }
     </script>
 
-    {/* 2. Google Funding Choices — Google's own certified CMP */}
-    {GOOGLE_CMP_LIVE && (
-      <script
-        is:inline
-        async
-        src={`https://fundingchoicesmessages.google.com/i/${ADSENSE_ID.replace('ca-', '')}?ers=1`}
-      ></script>
-    )}
+    {/* 2. The CMP used to load here: Google Funding Choices, keyed to the
+           AdSense publisher ID. Both went on 2026-12-04. Ezoic's Gatekeeper
+           CMP now does this job and loads at the very top of this file,
+           because Ezoic requires it ahead of their header script. */}
 
     {/* 3a. GA4 */}
     {ANALYTICS_LIVE && (
@@ -101,17 +98,7 @@ const CONSENT_REGIONS = [
       </>
     )}
 
-    {/* 3b. AdSense */}
-    {ADSENSE_LIVE && (
-      <script
-        is:inline
-        async
-        src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_ID}`}
-        crossorigin="anonymous"
-      ></script>
-    )}
-
-    {/* 3c. Mediavine — ships its own CMP, so USE_GOOGLE_CMP should stay off here */}
+    {/* 3b. Mediavine — ships its own CMP, and is mutually exclusive with Ezoic */}
     {MEDIAVINE_LIVE && (
       <script
         is:inline
@@ -123,7 +110,7 @@ const CONSENT_REGIONS = [
     )}
 
     {/* 4. Grow by Mediavine. Engagement tooling, not an ad network, so it sits
-           alongside AdSense rather than competing with it.
+           alongside whichever network is running rather than competing with it.
 
            Loads last on purpose: it is the least important script on the page
            and this site's whole argument is that a button plays the instant you

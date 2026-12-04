@@ -11,30 +11,31 @@ import Base from '../layouts/Base.astro';
 ------------------------------------------------------------------------- */
 import {
   AD_NETWORK,
-  ADSENSE_ID,
-  USE_GOOGLE_CMP,
   CHILD_DIRECTED,
   POLICY_EFFECTIVE,
   ADS_LIVE,
   ANALYTICS_LIVE,
-  ADSENSE_LIVE,
+  EZOIC_LIVE,
   GROW_LIVE,
   MEDIAVINE_LIVE,
   TRACKING_LIVE,
+  CONSENT_TOOL_LIVE,
 } from '../lib/monetization';
 
-/* Mirrors the exact condition Analytics.astro uses to load Google Funding
-   Choices, so the reopen control below can never be offered when the tool it
-   calls was never loaded. */
-const CMP_LIVE = TRACKING_LIVE && USE_GOOGLE_CMP && ADSENSE_ID !== '';
+/* Ezoic loads its own certified CMP (Gatekeeper Consent) at the very top of
+   Analytics.astro. Mirroring the exact flag here means the reopen control
+   below can never be offered when the tool it calls was never loaded.
+   Until 2026-12-04 this was Google Funding Choices, keyed to the AdSense
+   publisher ID; AdSense and that CMP were both removed. */
+const CMP_LIVE = TRACKING_LIVE && EZOIC_LIVE;
 
-/* Mediavine ships a consent management platform inside its own script. */
-const CONSENT_TOOL = CMP_LIVE || MEDIAVINE_LIVE;
+/* Both remaining networks ship a consent platform inside their own script. */
+const CONSENT_TOOL = CONSENT_TOOL_LIVE;
 
 /* An ad network can be selected while its ID is still blank. Nothing loads in
    that state, and the page has to say so rather than assume one of the two
    tidy cases. */
-const AD_NETWORK_PENDING = ADS_LIVE && !ADSENSE_LIVE && !MEDIAVINE_LIVE;
+const AD_NETWORK_PENDING = ADS_LIVE && !EZOIC_LIVE && !MEDIAVINE_LIVE;
 
 /* --- Last updated ---------------------------------------------------------
    POLICY_EFFECTIVE is a fixed string in the config. Formatting it is safe;
@@ -54,7 +55,7 @@ const LAST_UPDATED = new Date(`${POLICY_EFFECTIVE}T00:00:00Z`).toLocaleDateStrin
    here as the working fallback so this page never points at a black hole.
 
    TODO (owner): provision `privacy@bleepboard.com` and swap PRIVACY_TO to it.
-   Both AdSense and Mediavine expect a contact route on the privacy policy, and
+   Ezoic and Mediavine both expect a contact route on the privacy policy, and
    a shared legal/copyright inbox is workable but not ideal. Until the mailbox
    exists, do NOT print it — an address that bounces is worse than a shared one.
 ------------------------------------------------------------------------- */
@@ -67,7 +68,7 @@ const PRIVACY_TO = 'dmca@bleepboard.com';
    of those states says something different. */
 const liveBits: string[] = [];
 if (ANALYTICS_LIVE) liveBits.push('Google Analytics 4');
-if (ADSENSE_LIVE) liveBits.push('Google AdSense');
+if (EZOIC_LIVE) liveBits.push('Ezoic');
 if (MEDIAVINE_LIVE) liveBits.push('Mediavine');
 if (GROW_LIVE) liveBits.push('Grow by Mediavine');
 
@@ -426,7 +427,7 @@ const description = (() => {
         </span>
       </p>
     )}
-    {(ADSENSE_LIVE || MEDIAVINE_LIVE) && (
+    {(EZOIC_LIVE || MEDIAVINE_LIVE) && (
       <p class="status" data-live>
         <b>Active</b>
         <span>
@@ -474,19 +475,24 @@ const description = (() => {
         </li>
       </ul>
 
-      {ADSENSE_LIVE && (
+      {EZOIC_LIVE && (
         <>
-          <h3>Google AdSense</h3>
+          <h3>Ezoic</h3>
           <p>
-            Ads here are served by Google AdSense. Google’s use of advertising cookies
-            enables it and its partners to serve ads based on your visits to Bleepboard and
-            other sites on the internet. You can turn off personalised advertising in
-            <a href="https://myadcenter.google.com/" rel="noopener">Google Ads Settings</a>,
-            and Google explains its own ad technology on its
-            <a href="https://policies.google.com/technologies/ads" rel="noopener">advertising
-            technologies page</a>. Ad units placed by hand on this site reserve their space
-            before anything loads, so an ad arriving does not push the page around
-            underneath you.
+            Advertising here is managed by Ezoic, which loads its own script and fills the
+            slots through a long list of exchanges and demand partners. Any of those may set
+            or read its own cookie or identifier when an ad is requested or measured, and
+            Google is among them, so the Google controls listed below still apply. Ezoic
+            sets its own identifiers too, for frequency capping and for the split testing it
+            runs on layouts. It publishes what it collects in its
+            <a href="https://www.ezoic.com/privacy-policy/" rel="noopener">privacy policy</a>,
+            and the vendors it works with are listed in the consent tool itself.
+          </p>
+          <p>
+            Two things are worth stating plainly. We do not choose the individual
+            advertisers, and we never receive the identifiers any of them set. Ezoic also
+            serves the consent banner described below, so the answer you give there is the
+            one that governs this chain.
           </p>
         </>
       )}
@@ -504,16 +510,14 @@ const description = (() => {
           </p>
         </>
       )}
-      {!ADSENSE_LIVE && !MEDIAVINE_LIVE && (
+      {!EZOIC_LIVE && !MEDIAVINE_LIVE && (
         <>
           <h3>Which Network</h3>
           <p>
-            The two routes being considered are Google AdSense, which is self-managed, and
-            Mediavine, which is a managed provider that fills the slots through its own
-            script and a long list of advertising partners. The site’s code supports either
-            one, and ships neither until a network and an ID are configured. When that
-            happens, this section will name the network that is actually running and this
-            paragraph will go.
+            The two routes supported are Ezoic and Mediavine, both of them managed
+            providers that fill the slots through their own script and their own list of
+            advertising partners. The site ships neither until a network is configured.
+            When one is running, this section names it and this paragraph goes.
           </p>
         </>
       )}
@@ -654,9 +658,10 @@ const description = (() => {
         <>
           <h3>The Consent Banner</h3>
           <p>
-            Consent is collected by Google Funding Choices, Google’s own certified consent
-            management platform. It presents the banner, records your answer in your browser
-            and passes it to the tags. Your answer is stored locally, so it is per-browser
+            Consent is collected by Gatekeeper Consent, the IAB TCF certified platform that
+            Ezoic loads ahead of everything else on the page. It presents the banner, records
+            your answer in your browser and passes it to the tags and to the advertising
+            partners behind the slots. Your answer is stored locally, so it is per-browser
             and per-device.
           </p>
           <p>
@@ -697,18 +702,12 @@ const description = (() => {
             Switzerland, but there is no banner in which to grant it. We are saying that
             plainly rather than describing a mechanism that does not exist.
           </p>
-          {/* TODO (owner) — REAL COMPLIANCE GAP, NOT A COPY PROBLEM:
-              GDPR and the ePrivacy rules require prior consent for analytics and
-              advertising cookies, and Google additionally requires a certified CMP for
-              EEA/UK traffic on any property serving AdSense or AdMob ads.
-
-              Note the wiring, which is easy to get wrong: Analytics.astro loads Funding
-              Choices only when USE_GOOGLE_CMP is true AND ADSENSE_ID is set, because the
-              Funding Choices URL is built from the publisher ID. Setting USE_GOOGLE_CMP
-              on its own, with analytics live and no AdSense account, loads nothing.
-              Either add the AdSense publisher ID and create the message in the AdSense
-              UI, or add a different certified CMP. Until then, Consent Mode holds
-              storage denied in those regions, which is the safe failure but not a
+          {/* This branch renders only when tracking is live and no CMP is. That was
+              the site's real state until 2026-12-04, when Funding Choices was the only
+              CMP and it needed an AdSense publisher ID to load at all. Ezoic now ships
+              Gatekeeper Consent, so the ordinary path has a certified CMP again. If this
+              paragraph ever renders, the gap is back: Consent Mode holds storage denied
+              in the EEA, the UK and Switzerland, which is the safe failure but not a
               working consent flow. */}
         </>
       )}
@@ -721,10 +720,10 @@ const description = (() => {
             the UK or Switzerland, and this section will be rewritten to describe the real
             one when it is.
           </p>
-          {/* TODO (owner): a Google-certified CMP must be serving EEA/UK/CH traffic BEFORE
-              GA4_ID or AD_NETWORK is set. With AdSense that means USE_GOOGLE_CMP = true
-              plus a message created in the AdSense UI; Mediavine ships its own. Switching
-              the tags on first is a policy violation and a legal exposure, not a
+          {/* TODO (owner): a certified CMP must be serving EEA/UK/CH traffic BEFORE
+              GA4_ID or AD_NETWORK is set. Ezoic and Mediavine each ship their own, so in
+              practice this means configuring the network before the tags. Switching the
+              tags on first is a policy violation and a legal exposure, not a
               nice-to-have. */}
         </>
       )}
@@ -849,26 +848,39 @@ const description = (() => {
 
     {CMP_LIVE && (
       <script is:inline>
-        /* Reopens the Google Funding Choices consent message. The API is feature-
-           detected rather than assumed: a script blocker, a slow network, or a
-           message that was never created in the AdSense UI all leave googlefc
-           undefined. In that case the button says so rather than pretending to
-           have opted anyone out. is:inline keeps it here, next to the button it
-           belongs to, and keeps it out of the bundle on every other page. */
+        /* Reopens Ezoic's Gatekeeper consent banner. Gatekeeper is IAB TCF
+           certified, so the standard __tcfapi surface is what to call, rather
+           than anything Ezoic-specific that could be renamed. Until 2026-12-04
+           this called Google's Funding Choices revocation API instead, which
+           was removed along with the rest of that stack.
+
+           Every call is feature-detected rather than assumed: a script
+           blocker, a slow network or a CMP that never initialised all leave
+           the API undefined, and in that case the button says so rather than
+           pretending to have opted anyone out. is:inline keeps it next to the
+           button it belongs to and out of the bundle on every other page. */
         (function () {
           var btn = document.getElementById('cmp-reopen');
           var note = document.getElementById('cmp-reopen-note');
           if (!btn) return;
+          function sorry() {
+            if (!note) return;
+            note.textContent =
+              'The consent tool has not loaded in this browser, so there is nothing to reopen. A script or ad blocker will do that. Use the opt-out routes and browser controls above instead.';
+            note.hidden = false;
+          }
           btn.addEventListener('click', function () {
-            var fc = window.googlefc;
-            if (fc && typeof fc.showRevocationMessage === 'function') {
-              fc.showRevocationMessage();
-              return;
-            }
-            if (note) {
-              note.textContent =
-                'The consent tool has not loaded in this browser, so there is nothing to reopen. A script or ad blocker will do that. Use the opt-out routes and browser controls above instead.';
-              note.hidden = false;
+            var tcf = window.__tcfapi;
+            if (typeof tcf !== 'function') return sorry();
+            // displayConsentUi is the TCF v2 command Gatekeeper answers for a
+            // re-prompt. It reports failure through the callback's second
+            // argument, not by throwing, so both paths need handling.
+            try {
+              tcf('displayConsentUi', 2, function (_data, ok) {
+                if (ok === false) sorry();
+              });
+            } catch (e) {
+              sorry();
             }
           });
         })();

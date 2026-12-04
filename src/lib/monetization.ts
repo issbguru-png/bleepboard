@@ -7,34 +7,35 @@
  *
  * ── WHAT YOU NEED TO FILL IN ────────────────────────────────────────────────
  *   GA4_ID          Google Analytics 4 measurement ID, "G-XXXXXXXXXX"
- *   ADSENSE_ID      AdSense publisher ID, "ca-pub-0000000000000000"
  *   MEDIAVINE_ID    Mediavine site ID (they give you this at launch)
- *   PUBLISHER_DOMAIN Used in public/ads.txt — must match your AdSense account
  *
- * ── IMPORTANT: ADSENSE AND MEDIAVINE ARE NORMALLY MUTUALLY EXCLUSIVE ────────
- * Mediavine is full-service ad management — it takes over the ad slots and
- * generally requires exclusivity on the inventory it runs. Serving raw AdSense
- * units alongside it usually breaches their terms. Pick one:
+ * ── AdSense was removed on 2026-12-04 ───────────────────────────────────────
+ * It had never been approved for this domain and, more to the point, it could
+ * never have served: AdSlot.astro was the only thing that rendered an ad unit
+ * and nothing ever imported it, so the catalogue carried zero ad slots. The
+ * publisher script and Google Funding Choices were loading on every page and
+ * doing nothing but cost a request. Both are gone, along with the ads.txt
+ * entry and the component. Nothing about the removal is reversible by a flag,
+ * which is deliberate: a dormant ad stack that silently does nothing is worse
+ * than no ad stack.
  *
- *   AD_NETWORK = 'adsense'    → self-managed, no traffic minimum, you own the CMP
- *   AD_NETWORK = 'mediavine'  → full-service, higher RPM, ships its own CMP,
- *                               but has a traffic floor (Journey tier ~10k
- *                               sessions/mo, main programme far higher)
+ * ── EZOIC AND MEDIAVINE ARE MUTUALLY EXCLUSIVE ──────────────────────────────
+ * Both are full-service and both take over the inventory. Pick one:
+ *
+ *   AD_NETWORK = 'ezoic'      → live since 2026-12-04, ships its own CMP
+ *   AD_NETWORK = 'mediavine'  → full-service, ships its own CMP, but has a
+ *                               traffic floor (Journey tier ~10k sessions/mo)
  *   AD_NETWORK = 'none'       → nothing loads
- *
- * Set both IDs if you like; only AD_NETWORK decides what actually runs.
  */
 
-export type AdNetwork = 'none' | 'adsense' | 'mediavine';
+export type AdNetwork = 'none' | 'ezoic' | 'mediavine';
 
 /** Which ad network is live. Change this one line to switch. */
-export const AD_NETWORK: AdNetwork = 'adsense';
+export const AD_NETWORK: AdNetwork = 'ezoic';
 
 /** Google Analytics 4. Empty string = not loaded. */
 export const GA4_ID = 'G-RE0Q1R4421';
 
-/** AdSense publisher ID. Empty string = not loaded. */
-export const ADSENSE_ID = 'ca-pub-9795227844443219';
 
 /** Mediavine site ID. Empty string = not loaded. */
 export const MEDIAVINE_ID = ''; // TODO: from your Mediavine dashboard
@@ -58,17 +59,9 @@ export const MEDIAVINE_ID = ''; // TODO: from your Mediavine dashboard
  *
  * Note for whoever flips it: Grow is Mediavine's free engagement product, not
  * the Mediavine ad network, so it does NOT trip the exclusivity note above.
- * AD_NETWORK can stay 'adsense'.
+ * AD_NETWORK can stay 'ezoic'.
  */
 export const GROW_SITE_ID = '';
-
-/**
- * Google Funding Choices / Privacy & Messaging is Google's own CMP. It is
- * IAB TCF certified, free, and the practical choice if you run AdSense.
- * You still have to create the message in the AdSense UI; this only loads it.
- * Uses ADSENSE_ID, so no extra value needed — just switch it on.
- */
-export const USE_GOOGLE_CMP = true;
 
 /**
  * Ezoic.
@@ -78,17 +71,13 @@ export const USE_GOOGLE_CMP = true;
  * here touches DNS, so the Dynadot MX records that make dmca@bleepboard.com
  * reachable are untouched.
  *
- * EZOIC_LIVE stands the Google ad stack down, and that is deliberate rather
- * than tidy-mindedness. Ezoic serves its own consent platform
- * (gatekeeperconsent.com) and Google Funding Choices is already here. Two CMPs
- * on one page means a visitor in the EEA can be asked twice and the two
- * answers can disagree, which is worse than either alone. Only one can win,
- * Ezoic's integration requires theirs, and AdSense has never been approved for
- * this domain, so Google's CMP is currently guarding revenue that does not
- * exist. Set EZOIC_LIVE to false to put the Google stack back exactly as it
- * was; nothing else needs changing.
+ * Ezoic serves its own consent platform (gatekeeperconsent.com), which is IAB
+ * TCF certified. It is now the only CMP on the site: Google Funding Choices
+ * was removed with the rest of the AdSense stack, which also settles the
+ * problem of two consent tools asking the same EEA visitor twice and getting
+ * two answers that disagree.
  */
-export const EZOIC_LIVE = true;
+export const EZOIC_LIVE = AD_NETWORK === 'ezoic';
 
 /** Ads.txt Manager account that serves this domain's authorised-seller list.
  *  From the Ezoic setup flow: srv.adstxtmanager.com/19390/bleepboard.com */
@@ -118,14 +107,17 @@ export const CHILD_DIRECTED = false;
 /** Derived flags — don't edit these. */
 export const ADS_LIVE = AD_NETWORK !== 'none';
 export const ANALYTICS_LIVE = GA4_ID !== '';
-export const ADSENSE_LIVE = AD_NETWORK === 'adsense' && ADSENSE_ID !== '' && !EZOIC_LIVE;
 export const GROW_LIVE = GROW_SITE_ID !== '';
 export const MEDIAVINE_LIVE = AD_NETWORK === 'mediavine' && MEDIAVINE_ID !== '';
 
 /** Anything that sets a cookie or an ad identifier is live. Drives the policy. */
 export const TRACKING_LIVE = ADS_LIVE || ANALYTICS_LIVE || GROW_LIVE;
-/** Google's CMP only runs when Google is the one serving ads. See EZOIC_LIVE. */
-export const GOOGLE_CMP_LIVE = USE_GOOGLE_CMP && ADSENSE_ID !== '' && !EZOIC_LIVE;
+
+/** A consent tool is actually on the page. Both remaining networks ship their
+ *  own, so this is simply whether either is running. /privacy/ uses it to
+ *  decide whether it may offer a "reopen the banner" control, which must never
+ *  be shown when there is no banner to reopen. */
+export const CONSENT_TOOL_LIVE = EZOIC_LIVE || MEDIAVINE_LIVE;
 
 /** Date the privacy policy last materially changed. */
 export const POLICY_EFFECTIVE = '2026-09-12';
