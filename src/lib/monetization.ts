@@ -71,6 +71,30 @@ export const GROW_SITE_ID = '';
 export const USE_GOOGLE_CMP = true;
 
 /**
+ * Ezoic.
+ *
+ * bleepboard.com was added to the Ezoic account on 2026-12-04 and integrated
+ * by JavaScript, which is the only option Ezoic now offers new sites. Nothing
+ * here touches DNS, so the Dynadot MX records that make dmca@bleepboard.com
+ * reachable are untouched.
+ *
+ * EZOIC_LIVE stands the Google ad stack down, and that is deliberate rather
+ * than tidy-mindedness. Ezoic serves its own consent platform
+ * (gatekeeperconsent.com) and Google Funding Choices is already here. Two CMPs
+ * on one page means a visitor in the EEA can be asked twice and the two
+ * answers can disagree, which is worse than either alone. Only one can win,
+ * Ezoic's integration requires theirs, and AdSense has never been approved for
+ * this domain, so Google's CMP is currently guarding revenue that does not
+ * exist. Set EZOIC_LIVE to false to put the Google stack back exactly as it
+ * was; nothing else needs changing.
+ */
+export const EZOIC_LIVE = true;
+
+/** Ads.txt Manager account that serves this domain's authorised-seller list.
+ *  From the Ezoic setup flow: srv.adstxtmanager.com/19390/bleepboard.com */
+export const EZOIC_ADSTXT_MANAGER_ID = '19390';
+
+/**
  * COPPA / child-directed treatment.
  *
  * This catalogue is Roblox, FNAF, SpongeBob and Minecraft audio. COPPA turns on
@@ -94,12 +118,14 @@ export const CHILD_DIRECTED = false;
 /** Derived flags — don't edit these. */
 export const ADS_LIVE = AD_NETWORK !== 'none';
 export const ANALYTICS_LIVE = GA4_ID !== '';
-export const ADSENSE_LIVE = AD_NETWORK === 'adsense' && ADSENSE_ID !== '';
+export const ADSENSE_LIVE = AD_NETWORK === 'adsense' && ADSENSE_ID !== '' && !EZOIC_LIVE;
 export const GROW_LIVE = GROW_SITE_ID !== '';
 export const MEDIAVINE_LIVE = AD_NETWORK === 'mediavine' && MEDIAVINE_ID !== '';
 
 /** Anything that sets a cookie or an ad identifier is live. Drives the policy. */
 export const TRACKING_LIVE = ADS_LIVE || ANALYTICS_LIVE || GROW_LIVE;
+/** Google's CMP only runs when Google is the one serving ads. See EZOIC_LIVE. */
+export const GOOGLE_CMP_LIVE = USE_GOOGLE_CMP && ADSENSE_ID !== '' && !EZOIC_LIVE;
 
 /** Date the privacy policy last materially changed. */
 export const POLICY_EFFECTIVE = '2026-09-12';

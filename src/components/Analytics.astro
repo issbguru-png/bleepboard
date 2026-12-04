@@ -18,7 +18,7 @@ import {
   GA4_ID, ADSENSE_ID, MEDIAVINE_ID,
   ANALYTICS_LIVE, ADSENSE_LIVE, MEDIAVINE_LIVE, TRACKING_LIVE,
   GROW_SITE_ID, GROW_LIVE,
-  USE_GOOGLE_CMP, CHILD_DIRECTED,
+  GOOGLE_CMP_LIVE, CHILD_DIRECTED, EZOIC_LIVE,
 } from '../lib/monetization';
 
 /** EEA + UK + Switzerland. Consent is denied by default in these regions and
@@ -29,6 +29,22 @@ const CONSENT_REGIONS = [
   'IS','LI','NO','GB','CH',
 ];
 ---
+{/* 0. Ezoic, which has to come before anything else in the document.
+      Their privacy scripts load ahead of their header script, which is their
+      documented requirement, and data-cfasync="false" has to sit in front of
+      src to do its job. This renders outside the TRACKING_LIVE block on
+      purpose: Ezoic is the ad stack now, not a passenger on Google's. */}
+{EZOIC_LIVE && (
+  <>
+    <script is:inline data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js"></script>
+    <script is:inline data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js"></script>
+    <script is:inline async src="//www.ezojs.com/ezoic/sa.min.js"></script>
+    <script is:inline>
+      window.ezstandalone = window.ezstandalone || {};
+      ezstandalone.cmd = ezstandalone.cmd || [];
+    </script>
+  </>
+)}
 {TRACKING_LIVE && (
   <>
     {/* 1. Consent Mode v2 defaults — before any Google script */}
@@ -65,7 +81,7 @@ const CONSENT_REGIONS = [
     </script>
 
     {/* 2. Google Funding Choices — Google's own certified CMP */}
-    {USE_GOOGLE_CMP && ADSENSE_ID && (
+    {GOOGLE_CMP_LIVE && (
       <script
         is:inline
         async
