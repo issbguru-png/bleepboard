@@ -26,6 +26,11 @@ Google's point of view this is a hosting swap, not a migration — there are no
 redirects to manage and no URL mapping. SEO risk is low, which is why doing it
 now, at zero traffic, is cheaper than doing it later.
 
+> **Note, 2026-12-04:** DNS has since moved to Cloudflare on its own, to get a
+> real 301 on `/ads.txt` for Ezoic. Hosting is still GitHub Pages, so
+> everything below still applies; the nameserver step is already done. See
+> `docs/dns-cloudflare.md`.
+
 ## Prerequisites (owner only — these need your login)
 
 - A Cloudflare account. Free tier is enough.

@@ -1,0 +1,27 @@
+bleepboard.com zone as held by Dynadot (ns1/ns2.dyna-ns.net)
+Captured 2026-12-04 before the Cloudflare migration.
+SOA serial 2026112701
+
+TYPE   NAME                 VALUE
+A      @                    185.199.108.153      (GitHub Pages)
+A      @                    185.199.109.153      (GitHub Pages)
+A      @                    185.199.110.153      (GitHub Pages)
+A      @                    185.199.111.153      (GitHub Pages)
+CNAME  www                  issbguru-png.github.io.
+MX     @                    0 parkmail.dynadot.com.        <-- dmca@bleepboard.com depends on this
+TXT    @                    google-site-verification=PqpQyWbLs4Wc_GyrddPLvlf3Obt5y8J_n7slw2jrqbo
+TXT    @                    yandex-verification: 40dcff872ea2c6b7
+TXT    @                    v=spf1 mx ~all                 <-- "mx" means it resolves via the MX above
+TXT    _dmarc               v=DMARC1; p=none; rua=mailto:parkmail-dmarc@dynadot.com
+CNAME  default._domainkey   clients._domainkey.webhost.dynadot.com.   (DKIM)
+
+No AAAA. No CAA. No SRV found.
+
+Notes for the migration:
+- The apex A records MUST be PROXIED (orange cloud) or Cloudflare Redirect
+  Rules will not fire, and the /ads.txt redirect is the whole point.
+- With GitHub Pages behind a Cloudflare proxy, SSL mode must be Full or
+  Full (strict). Flexible causes a redirect loop.
+- MX, SPF, DKIM and DMARC are one interlocking set. The SPF record says
+  "v=spf1 mx ~all", so it authorises whatever the MX points at. Breaking the
+  MX breaks both mail delivery and the SPF meaning.
