@@ -1,0 +1,58 @@
+# Keep data/ads-ezoic.txt in step with Ezoic's Ads.txt Manager.
+#
+# Ezoic's documented setup is a 301 from /ads.txt to srv.adstxtmanager.com.
+# GitHub Pages cannot serve one: its only redirect is a meta refresh, and an
+# ads.txt crawler reads bytes, not HTML. Building the file from a live fetch
+# would be the other option and a worse one, because a flaky network call at
+# build time would quietly ship an ads.txt missing every Ezoic partner, and
+# an ads.txt that omits a seller stops that seller bidding.
+#
+# So the list is committed, and this refreshes it. Ezoic adds partners over
+# time, most visibly right after a site is approved, so a stale file costs
+# real money rather than tidiness.
+name: Refresh Ezoic ads.txt
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the managed list
+        run: |
+          set -euo pipefail
+          # --fail so an HTTP error stops the job instead of writing an error
+          # page into ads.txt, which would be worse than leaving it stale.
+          curl -sSL --fail --retry 3 --retry-delay 5 \
+            "https://srv.adstxtmanager.com/19390/bleepboard.com" -o /tmp/ads-ezoic.txt
+          # A truncated or empty response is the failure mode that would do the
+          # real damage, so refuse anything that does not look like the list.
+          if ! grep -q '^ezoic\.ai,' /tmp/ads-ezoic.txt; then
+            echo "Response does not contain an ezoic.ai seller line. Refusing to write it:"
+            head -20 /tmp/ads-ezoic.txt
+            exit 1
+          fi
+          mv /tmp/ads-ezoic.txt data/ads-ezoic.txt
+
+      - name: Commit if it changed
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- data/ads-ezoic.txt; then
+            echo "No change."
+            exit 0
+          fi
+          echo "Ezoic's list changed:"
+          git --no-pager diff --stat -- data/ads-ezoic.txt
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ads-ezoic.txt
+          git commit -m "Refresh Ezoic ads.txt from Ads.txt Manager 19390"
+          git push
