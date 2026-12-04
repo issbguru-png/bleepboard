@@ -32,7 +32,9 @@ export const GET: APIRoute = () => {
     // mean a flaky network call could empty this file and silently stop every
     // Ezoic partner bidding. So the list is committed and refreshed on a
     // schedule by .github/workflows/ads-txt.yml.
-    lines.push('');
+    // Only separate from a preceding block; Ezoic is first now that AdSense
+    // is gone, and a leading blank line in an ads.txt is untidy at best.
+    if (lines.length) lines.push('');
     lines.push(`# Ezoic, via Ads.txt Manager ${EZOIC_ADSTXT_MANAGER_ID}.`);
     lines.push('# Refreshed by .github/workflows/ads-txt.yml. Do not hand-edit data/ads-ezoic.txt.');
     try {
