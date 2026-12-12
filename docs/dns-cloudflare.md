@@ -1,5 +1,12 @@
 # DNS moved to Cloudflare, 2026-12-04
 
+> **Update, 2026-12-12:** Ezoic was removed from the site. The `/ads.txt`
+> Redirect Rule below exists only for Ezoic and should be deleted in the
+> Cloudflare dashboard (Rules → Redirect Rules), so that `/ads.txt` falls
+> through to the file the site builds itself. Until it is deleted, crawlers
+> are still sent to Ezoic's seller list. DNS stays on Cloudflare; nothing else
+> here changes.
+
 Hosting did not move. GitHub Pages still builds and serves the site. Only the
 nameservers changed, and the apex is now proxied through Cloudflare so that
 edge rules apply. `docs/migrate-to-cloudflare.md` describes a different and

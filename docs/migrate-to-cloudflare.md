@@ -29,7 +29,8 @@ now, at zero traffic, is cheaper than doing it later.
 > **Note, 2026-12-04:** DNS has since moved to Cloudflare on its own, to get a
 > real 301 on `/ads.txt` for Ezoic. Hosting is still GitHub Pages, so
 > everything below still applies; the nameserver step is already done. See
-> `docs/dns-cloudflare.md`.
+> `docs/dns-cloudflare.md`. Ezoic itself was removed on 2026-12-12, and that
+> redirect is due to be deleted with it.
 
 ## Prerequisites (owner only — these need your login)
 

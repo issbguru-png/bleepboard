@@ -3,8 +3,6 @@
  * Analytics, consent and ad-network loading. Renders in <head>.
  *
  * ORDER MATTERS AND IS NOT NEGOTIABLE:
- *   0. Ezoic (its own CMP first, then its header script) — Ezoic requires it
- *      ahead of everything, and it is the only CMP on the site
  *   1. Consent Mode v2 defaults  ← must run BEFORE anything Google loads
  *   2. gtag.js / ad network
  *
@@ -19,7 +17,7 @@ import {
   GA4_ID, MEDIAVINE_ID,
   ANALYTICS_LIVE, MEDIAVINE_LIVE, TRACKING_LIVE,
   GROW_SITE_ID, GROW_LIVE,
-  CHILD_DIRECTED, EZOIC_LIVE,
+  CHILD_DIRECTED,
 } from '../lib/monetization';
 
 /** EEA + UK + Switzerland. Consent is denied by default in these regions and
@@ -30,22 +28,6 @@ const CONSENT_REGIONS = [
   'IS','LI','NO','GB','CH',
 ];
 ---
-{/* 0. Ezoic, which has to come before anything else in the document.
-      Their privacy scripts load ahead of their header script, which is their
-      documented requirement, and data-cfasync="false" has to sit in front of
-      src to do its job. This renders outside the TRACKING_LIVE block on
-      purpose: Ezoic is the ad stack now, not a passenger on Google's. */}
-{EZOIC_LIVE && (
-  <>
-    <script is:inline data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js"></script>
-    <script is:inline data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js"></script>
-    <script is:inline async src="//www.ezojs.com/ezoic/sa.min.js"></script>
-    <script is:inline>
-      window.ezstandalone = window.ezstandalone || {};
-      ezstandalone.cmd = ezstandalone.cmd || [];
-    </script>
-  </>
-)}
 {TRACKING_LIVE && (
   <>
     {/* 1. Consent Mode v2 defaults — before any Google script */}
@@ -82,9 +64,10 @@ const CONSENT_REGIONS = [
     </script>
 
     {/* 2. The CMP used to load here: Google Funding Choices, keyed to the
-           AdSense publisher ID. Both went on 2026-12-04. Ezoic's Gatekeeper
-           CMP now does this job and loads at the very top of this file,
-           because Ezoic requires it ahead of their header script. */}
+           AdSense publisher ID, until 2026-12-04, and then Ezoic's Gatekeeper
+           CMP until Ezoic was removed on 2026-12-12. No CMP loads now, so
+           Consent Mode keeps storage denied in the EEA, the UK and
+           Switzerland. Mediavine ships its own when it goes live. */}
 
     {/* 3a. GA4 */}
     {ANALYTICS_LIVE && (
@@ -98,7 +81,7 @@ const CONSENT_REGIONS = [
       </>
     )}
 
-    {/* 3b. Mediavine — ships its own CMP, and is mutually exclusive with Ezoic */}
+    {/* 3b. Mediavine — ships its own CMP */}
     {MEDIAVINE_LIVE && (
       <script
         is:inline
