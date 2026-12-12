@@ -19,19 +19,23 @@
  * which is deliberate: a dormant ad stack that silently does nothing is worse
  * than no ad stack.
  *
- * ── EZOIC AND MEDIAVINE ARE MUTUALLY EXCLUSIVE ──────────────────────────────
- * Both are full-service and both take over the inventory. Pick one:
+ * ── Ezoic was removed on 2026-12-12 ────────────────────────────────────────
+ * The owner dropped it. Its header script, its Gatekeeper consent platform,
+ * the committed ads.txt list and the nightly workflow that refreshed it are
+ * all gone. The Cloudflare Redirect Rule that sent /ads.txt to Ezoic's Ads.txt
+ * Manager lives in the Cloudflare dashboard, not here; see
+ * docs/dns-cloudflare.md.
  *
- *   AD_NETWORK = 'ezoic'      → live since 2026-12-04, ships its own CMP
+ * ── AD NETWORK ──────────────────────────────────────────────────────────────
  *   AD_NETWORK = 'mediavine'  → full-service, ships its own CMP, but has a
  *                               traffic floor (Journey tier ~10k sessions/mo)
  *   AD_NETWORK = 'none'       → nothing loads
  */
 
-export type AdNetwork = 'none' | 'ezoic' | 'mediavine';
+export type AdNetwork = 'none' | 'mediavine';
 
 /** Which ad network is live. Change this one line to switch. */
-export const AD_NETWORK: AdNetwork = 'ezoic';
+export const AD_NETWORK: AdNetwork = 'none';
 
 /** Google Analytics 4. Empty string = not loaded. */
 export const GA4_ID = 'G-RE0Q1R4421';
@@ -58,30 +62,9 @@ export const MEDIAVINE_ID = ''; // TODO: from your Mediavine dashboard
  *   (decodes to Site:95dab47a-b16f-4079-84d1-fef7c8f48ba2)
  *
  * Note for whoever flips it: Grow is Mediavine's free engagement product, not
- * the Mediavine ad network, so it does NOT trip the exclusivity note above.
- * AD_NETWORK can stay 'ezoic'.
+ * the Mediavine ad network, so it works with AD_NETWORK set to 'none'.
  */
 export const GROW_SITE_ID = '';
-
-/**
- * Ezoic.
- *
- * bleepboard.com was added to the Ezoic account on 2026-12-04 and integrated
- * by JavaScript, which is the only option Ezoic now offers new sites. Nothing
- * here touches DNS, so the Dynadot MX records that make dmca@bleepboard.com
- * reachable are untouched.
- *
- * Ezoic serves its own consent platform (gatekeeperconsent.com), which is IAB
- * TCF certified. It is now the only CMP on the site: Google Funding Choices
- * was removed with the rest of the AdSense stack, which also settles the
- * problem of two consent tools asking the same EEA visitor twice and getting
- * two answers that disagree.
- */
-export const EZOIC_LIVE = AD_NETWORK === 'ezoic';
-
-/** Ads.txt Manager account that serves this domain's authorised-seller list.
- *  From the Ezoic setup flow: srv.adstxtmanager.com/19390/bleepboard.com */
-export const EZOIC_ADSTXT_MANAGER_ID = '19390';
 
 /**
  * COPPA / child-directed treatment.
@@ -113,11 +96,11 @@ export const MEDIAVINE_LIVE = AD_NETWORK === 'mediavine' && MEDIAVINE_ID !== '';
 /** Anything that sets a cookie or an ad identifier is live. Drives the policy. */
 export const TRACKING_LIVE = ADS_LIVE || ANALYTICS_LIVE || GROW_LIVE;
 
-/** A consent tool is actually on the page. Both remaining networks ship their
- *  own, so this is simply whether either is running. /privacy/ uses it to
- *  decide whether it may offer a "reopen the banner" control, which must never
- *  be shown when there is no banner to reopen. */
-export const CONSENT_TOOL_LIVE = EZOIC_LIVE || MEDIAVINE_LIVE;
+/** A consent tool is actually on the page. Mediavine ships its own, and since
+ *  Ezoic went it is the only route to one. /privacy/ uses this to decide
+ *  whether it may offer a "reopen the banner" control, which must never be
+ *  shown when there is no banner to reopen. */
+export const CONSENT_TOOL_LIVE = MEDIAVINE_LIVE;
 
 /** Date the privacy policy last materially changed. */
-export const POLICY_EFFECTIVE = '2026-09-12';
+export const POLICY_EFFECTIVE = '2026-12-12';

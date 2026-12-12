@@ -15,27 +15,21 @@ import {
   POLICY_EFFECTIVE,
   ADS_LIVE,
   ANALYTICS_LIVE,
-  EZOIC_LIVE,
   GROW_LIVE,
   MEDIAVINE_LIVE,
   TRACKING_LIVE,
   CONSENT_TOOL_LIVE,
 } from '../lib/monetization';
 
-/* Ezoic loads its own certified CMP (Gatekeeper Consent) at the very top of
-   Analytics.astro. Mirroring the exact flag here means the reopen control
-   below can never be offered when the tool it calls was never loaded.
-   Until 2026-12-04 this was Google Funding Choices, keyed to the AdSense
-   publisher ID; AdSense and that CMP were both removed. */
-const CMP_LIVE = TRACKING_LIVE && EZOIC_LIVE;
-
-/* Both remaining networks ship a consent platform inside their own script. */
+/* Mediavine ships a consent platform inside its own script. Until 2026-12-04
+   the CMP was Google Funding Choices, and until 2026-12-12 it was Ezoic's
+   Gatekeeper Consent; both went with the networks that loaded them. */
 const CONSENT_TOOL = CONSENT_TOOL_LIVE;
 
 /* An ad network can be selected while its ID is still blank. Nothing loads in
    that state, and the page has to say so rather than assume one of the two
    tidy cases. */
-const AD_NETWORK_PENDING = ADS_LIVE && !EZOIC_LIVE && !MEDIAVINE_LIVE;
+const AD_NETWORK_PENDING = ADS_LIVE && !MEDIAVINE_LIVE;
 
 /* --- Last updated ---------------------------------------------------------
    POLICY_EFFECTIVE is a fixed string in the config. Formatting it is safe;
@@ -55,7 +49,7 @@ const LAST_UPDATED = new Date(`${POLICY_EFFECTIVE}T00:00:00Z`).toLocaleDateStrin
    here as the working fallback so this page never points at a black hole.
 
    TODO (owner): provision `privacy@bleepboard.com` and swap PRIVACY_TO to it.
-   Ezoic and Mediavine both expect a contact route on the privacy policy, and
+   Mediavine expects a contact route on the privacy policy, and
    a shared legal/copyright inbox is workable but not ideal. Until the mailbox
    exists, do NOT print it — an address that bounces is worse than a shared one.
 ------------------------------------------------------------------------- */
@@ -68,7 +62,6 @@ const PRIVACY_TO = 'dmca@bleepboard.com';
    of those states says something different. */
 const liveBits: string[] = [];
 if (ANALYTICS_LIVE) liveBits.push('Google Analytics 4');
-if (EZOIC_LIVE) liveBits.push('Ezoic');
 if (MEDIAVINE_LIVE) liveBits.push('Mediavine');
 if (GROW_LIVE) liveBits.push('Grow by Mediavine');
 
@@ -427,7 +420,7 @@ const description = (() => {
         </span>
       </p>
     )}
-    {(EZOIC_LIVE || MEDIAVINE_LIVE) && (
+    {MEDIAVINE_LIVE && (
       <p class="status" data-live>
         <b>Active</b>
         <span>
@@ -475,27 +468,6 @@ const description = (() => {
         </li>
       </ul>
 
-      {EZOIC_LIVE && (
-        <>
-          <h3>Ezoic</h3>
-          <p>
-            Advertising here is managed by Ezoic, which loads its own script and fills the
-            slots through a long list of exchanges and demand partners. Any of those may set
-            or read its own cookie or identifier when an ad is requested or measured, and
-            Google is among them, so the Google controls listed below still apply. Ezoic
-            sets its own identifiers too, for frequency capping and for the split testing it
-            runs on layouts. It publishes what it collects in its
-            <a href="https://www.ezoic.com/privacy-policy/" rel="noopener">privacy policy</a>,
-            and the vendors it works with are listed in the consent tool itself.
-          </p>
-          <p>
-            Two things are worth stating plainly. We do not choose the individual
-            advertisers, and we never receive the identifiers any of them set. Ezoic also
-            serves the consent banner described below, so the answer you give there is the
-            one that governs this chain.
-          </p>
-        </>
-      )}
       {MEDIAVINE_LIVE && (
         <>
           <h3>Mediavine</h3>
@@ -510,14 +482,14 @@ const description = (() => {
           </p>
         </>
       )}
-      {!EZOIC_LIVE && !MEDIAVINE_LIVE && (
+      {!MEDIAVINE_LIVE && (
         <>
           <h3>Which Network</h3>
           <p>
-            The two routes supported are Ezoic and Mediavine, both of them managed
-            providers that fill the slots through their own script and their own list of
-            advertising partners. The site ships neither until a network is configured.
-            When one is running, this section names it and this paragraph goes.
+            The route supported is Mediavine, a managed provider that fills the slots
+            through its own script and its own list of advertising partners. The site
+            ships no ad network until one is configured. When one is running, this
+            section names it and this paragraph goes.
           </p>
         </>
       )}
@@ -654,24 +626,6 @@ const description = (() => {
         </li>
       </ul>
 
-      {CMP_LIVE && (
-        <>
-          <h3>The Consent Banner</h3>
-          <p>
-            Consent is collected by Gatekeeper Consent, the IAB TCF certified platform that
-            Ezoic loads ahead of everything else on the page. It presents the banner, records
-            your answer in your browser and passes it to the tags and to the advertising
-            partners behind the slots. Your answer is stored locally, so it is per-browser
-            and per-device.
-          </p>
-          <p>
-            To change it later, use the
-            <a href="#do-not-sell">privacy controls</a> below, which reopen the same banner.
-            Clearing cookies and site data for bleepboard.com also erases the stored answer,
-            and the banner will ask again on your next visit.
-          </p>
-        </>
-      )}
       {MEDIAVINE_LIVE && (
         <>
           <h3>The Consent Banner</h3>
@@ -704,11 +658,11 @@ const description = (() => {
           </p>
           {/* This branch renders only when tracking is live and no CMP is. That was
               the site's real state until 2026-12-04, when Funding Choices was the only
-              CMP and it needed an AdSense publisher ID to load at all. Ezoic now ships
-              Gatekeeper Consent, so the ordinary path has a certified CMP again. If this
-              paragraph ever renders, the gap is back: Consent Mode holds storage denied
-              in the EEA, the UK and Switzerland, which is the safe failure but not a
-              working consent flow. */}
+              CMP and it needed an AdSense publisher ID to load at all, and it is the
+              state again since Ezoic and its Gatekeeper Consent were removed on
+              2026-12-12. Consent Mode holds storage denied in the EEA, the UK and
+              Switzerland, which is the safe failure but not a working consent flow.
+              Mediavine ships its own CMP and ends this state when it goes live. */}
         </>
       )}
       {!TRACKING_LIVE && (
@@ -721,7 +675,7 @@ const description = (() => {
             one when it is.
           </p>
           {/* TODO (owner): a certified CMP must be serving EEA/UK/CH traffic BEFORE
-              GA4_ID or AD_NETWORK is set. Ezoic and Mediavine each ship their own, so in
+              GA4_ID or AD_NETWORK is set. Mediavine ships its own, so in
               practice this means configuring the network before the tags. Switching the
               tags on first is a policy violation and a legal exposure, not a
               nice-to-have. */}
@@ -769,18 +723,6 @@ const description = (() => {
       <ol class="steps">
         <li>
           <b>Your consent answer</b>
-          {CMP_LIVE && (
-            <>
-              <span>
-                Reopen the consent tool and change what you allow. This is the control that
-                governs the tags on this site directly.
-              </span>
-              <button class="dns-btn" id="cmp-reopen" type="button">
-                Change my consent choices
-              </button>
-              <span class="dns-note" id="cmp-reopen-note" hidden></span>
-            </>
-          )}
           {MEDIAVINE_LIVE && (
             <span>
               The consent tool that came with the ad script carries its own privacy settings
@@ -845,47 +787,6 @@ const description = (() => {
         is genuinely loaded, or tells you where to go instead.
       </span>
     </p>
-
-    {CMP_LIVE && (
-      <script is:inline>
-        /* Reopens Ezoic's Gatekeeper consent banner. Gatekeeper is IAB TCF
-           certified, so the standard __tcfapi surface is what to call, rather
-           than anything Ezoic-specific that could be renamed. Until 2026-12-04
-           this called Google's Funding Choices revocation API instead, which
-           was removed along with the rest of that stack.
-
-           Every call is feature-detected rather than assumed: a script
-           blocker, a slow network or a CMP that never initialised all leave
-           the API undefined, and in that case the button says so rather than
-           pretending to have opted anyone out. is:inline keeps it next to the
-           button it belongs to and out of the bundle on every other page. */
-        (function () {
-          var btn = document.getElementById('cmp-reopen');
-          var note = document.getElementById('cmp-reopen-note');
-          if (!btn) return;
-          function sorry() {
-            if (!note) return;
-            note.textContent =
-              'The consent tool has not loaded in this browser, so there is nothing to reopen. A script or ad blocker will do that. Use the opt-out routes and browser controls above instead.';
-            note.hidden = false;
-          }
-          btn.addEventListener('click', function () {
-            var tcf = window.__tcfapi;
-            if (typeof tcf !== 'function') return sorry();
-            // displayConsentUi is the TCF v2 command Gatekeeper answers for a
-            // re-prompt. It reports failure through the callback's second
-            // argument, not by throwing, so both paths need handling.
-            try {
-              tcf('displayConsentUi', 2, function (_data, ok) {
-                if (ok === false) sorry();
-              });
-            } catch (e) {
-              sorry();
-            }
-          });
-        })();
-      </script>
-    )}
   </section>
 
   {/* ==================== 6. children ==================== */}
