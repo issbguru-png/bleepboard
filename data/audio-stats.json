@@ -1,0 +1,6098 @@
+{
+ "_source": "ffprobe and ffmpeg volumedetect, run over public/audio/*.mp3",
+ "_measured": "2026-12-24",
+ "_files": 609,
+ "_note": "seconds, bytes, kbps, hz and channels come from ffprobe. peakDb and meanDb are dBFS from ffmpeg volumedetect. louderThan is the share of the catalogue this clip beats on mean level, computed here so the page never has to do it.",
+ "clips": {
+  "19-dollar-fortnite-card": {
+   "seconds": 15.14,
+   "bytes": 138223,
+   "kbps": 73,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.8,
+   "meanDb": -19.5,
+   "louderThan": 47
+  },
+  "2000-years-later": {
+   "seconds": 3.55,
+   "bytes": 39963,
+   "kbps": 90,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1,
+   "meanDb": -25.1,
+   "louderThan": 20
+  },
+  "33-max-verstappen": {
+   "seconds": 7.64,
+   "bytes": 71911,
+   "kbps": 75,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.8,
+   "meanDb": -16.5,
+   "louderThan": 65
+  },
+  "6-7-original": {
+   "seconds": 5.11,
+   "bytes": 54241,
+   "kbps": 85,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -7,
+   "meanDb": -19.8,
+   "louderThan": 44
+  },
+  "6-7-sound-effect": {
+   "seconds": 5.11,
+   "bytes": 54254,
+   "kbps": 85,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -7,
+   "meanDb": -19.8,
+   "louderThan": 44
+  },
+  "67-kid": {
+   "seconds": 11.07,
+   "bytes": 123467,
+   "kbps": 89,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.1,
+   "meanDb": -11.3,
+   "louderThan": 84
+  },
+  "67-merry-rizzmas": {
+   "seconds": 8.36,
+   "bytes": 93757,
+   "kbps": 90,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -7.4,
+   "meanDb": -20.5,
+   "louderThan": 40
+  },
+  "67-mini-version": {
+   "seconds": 2.24,
+   "bytes": 17444,
+   "kbps": 62,
+   "hz": 48000,
+   "channels": 1,
+   "peakDb": -21.9,
+   "meanDb": -42.8,
+   "louderThan": 0
+  },
+  "789-meme": {
+   "seconds": 21.91,
+   "bytes": 337189,
+   "kbps": 123,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -5.3,
+   "louderThan": 97
+  },
+  "9-10-vine": {
+   "seconds": 6.22,
+   "bytes": 51569,
+   "kbps": 66,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -0.4,
+   "meanDb": -19.6,
+   "louderThan": 46
+  },
+  "a-few-moments-later": {
+   "seconds": 2.28,
+   "bytes": 30204,
+   "kbps": 106,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.6,
+   "meanDb": -26,
+   "louderThan": 17
+  },
+  "aayein": {
+   "seconds": 0.63,
+   "bytes": 6767,
+   "kbps": 86,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.3,
+   "meanDb": -21.8,
+   "louderThan": 33
+  },
+  "abhi-maza-aayega": {
+   "seconds": 13.4,
+   "bytes": 101320,
+   "kbps": 60,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.1,
+   "meanDb": -12.9,
+   "louderThan": 80
+  },
+  "acumalaka": {
+   "seconds": 2.88,
+   "bytes": 30909,
+   "kbps": 86,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -7.4,
+   "meanDb": -18.1,
+   "louderThan": 55
+  },
+  "aguero": {
+   "seconds": 8.18,
+   "bytes": 103555,
+   "kbps": 101,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -4,
+   "meanDb": -19.2,
+   "louderThan": 49
+  },
+  "air-horn": {
+   "seconds": 1.4,
+   "bytes": 6417,
+   "kbps": 37,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -4,
+   "meanDb": -10.1,
+   "louderThan": 87
+  },
+  "alarm-beeps": {
+   "seconds": 0.6,
+   "bytes": 3454,
+   "kbps": 46,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -14.3,
+   "meanDb": -17.5,
+   "louderThan": 59
+  },
+  "alastor-greeting": {
+   "seconds": 4.06,
+   "bytes": 46941,
+   "kbps": 93,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -18.1,
+   "meanDb": -33.7,
+   "louderThan": 3
+  },
+  "alastor-its-a-deal": {
+   "seconds": 4.61,
+   "bytes": 67491,
+   "kbps": 117,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -9.7,
+   "louderThan": 89
+  },
+  "alastor-lovely": {
+   "seconds": 1.46,
+   "bytes": 18955,
+   "kbps": 104,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -7.7,
+   "meanDb": -25.9,
+   "louderThan": 17
+  },
+  "alastor-nuh-uh": {
+   "seconds": 2.62,
+   "bytes": 41470,
+   "kbps": 127,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -10.1,
+   "meanDb": -25.8,
+   "louderThan": 18
+  },
+  "amber-alert": {
+   "seconds": 11,
+   "bytes": 90616,
+   "kbps": 66,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -8.9,
+   "meanDb": -18.1,
+   "louderThan": 55
+  },
+  "among-us-alert-buzzer": {
+   "seconds": 1.63,
+   "bytes": 13182,
+   "kbps": 65,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5,
+   "meanDb": -22.3,
+   "louderThan": 30
+  },
+  "among-us-emergency-meeting": {
+   "seconds": 3.2,
+   "bytes": 31447,
+   "kbps": 78,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -5.8,
+   "meanDb": -23,
+   "louderThan": 27
+  },
+  "among-us-kill": {
+   "seconds": 1.25,
+   "bytes": 13506,
+   "kbps": 87,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -3.9,
+   "meanDb": -23.6,
+   "louderThan": 25
+  },
+  "among-us-role-reveal": {
+   "seconds": 4.25,
+   "bytes": 56104,
+   "kbps": 106,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -7.1,
+   "meanDb": -28.1,
+   "louderThan": 11
+  },
+  "among-us-roundstart": {
+   "seconds": 4.49,
+   "bytes": 57552,
+   "kbps": 102,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.3,
+   "meanDb": -20.2,
+   "louderThan": 41
+  },
+  "among-us-series-intro": {
+   "seconds": 22.56,
+   "bytes": 309554,
+   "kbps": 110,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -18.2,
+   "meanDb": -34.5,
+   "louderThan": 2
+  },
+  "among-us-sus": {
+   "seconds": 4.65,
+   "bytes": 72431,
+   "kbps": 125,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -8.1,
+   "louderThan": 93
+  },
+  "anderdingus": {
+   "seconds": 2.02,
+   "bytes": 16574,
+   "kbps": 66,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.5,
+   "meanDb": -15.3,
+   "louderThan": 70
+  },
+  "angry-monkey": {
+   "seconds": 15.12,
+   "bytes": 153617,
+   "kbps": 81,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -9,
+   "meanDb": -22.2,
+   "louderThan": 31
+  },
+  "anime-wow": {
+   "seconds": 4.18,
+   "bytes": 43338,
+   "kbps": 83,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -4.8,
+   "meanDb": -21.9,
+   "louderThan": 32
+  },
+  "applause": {
+   "seconds": 7.72,
+   "bytes": 136673,
+   "kbps": 142,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.5,
+   "meanDb": -19.9,
+   "louderThan": 44
+  },
+  "apple-pay": {
+   "seconds": 1.41,
+   "bytes": 7484,
+   "kbps": 42,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -12,
+   "meanDb": -34.3,
+   "louderThan": 3
+  },
+  "are-you-smiling-why-not": {
+   "seconds": 5.76,
+   "bytes": 74804,
+   "kbps": 104,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.6,
+   "meanDb": -14,
+   "louderThan": 76
+  },
+  "aughhh": {
+   "seconds": 1.84,
+   "bytes": 17109,
+   "kbps": 74,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -11.2,
+   "meanDb": -24.6,
+   "louderThan": 21
+  },
+  "automatic-gunfire": {
+   "seconds": 40.18,
+   "bytes": 476686,
+   "kbps": 95,
+   "hz": 24000,
+   "channels": 2,
+   "peakDb": -2.5,
+   "meanDb": -26.1,
+   "louderThan": 16
+  },
+  "aww": {
+   "seconds": 2.98,
+   "bytes": 23733,
+   "kbps": 64,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.3,
+   "meanDb": -22,
+   "louderThan": 32
+  },
+  "ayo-wtf": {
+   "seconds": 4.64,
+   "bytes": 40877,
+   "kbps": 70,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5.9,
+   "meanDb": -21.9,
+   "louderThan": 32
+  },
+  "baby-laughing": {
+   "seconds": 6.59,
+   "bytes": 53760,
+   "kbps": 65,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.3,
+   "meanDb": -23,
+   "louderThan": 27
+  },
+  "baby-lion-roar": {
+   "seconds": 1.59,
+   "bytes": 21097,
+   "kbps": 106,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -6.9,
+   "meanDb": -25.5,
+   "louderThan": 19
+  },
+  "backrooms-ambience": {
+   "seconds": 5.8,
+   "bytes": 75652,
+   "kbps": 104,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -15.8,
+   "meanDb": -19.1,
+   "louderThan": 49
+  },
+  "bad-to-the-bone": {
+   "seconds": 2.08,
+   "bytes": 5247,
+   "kbps": 20,
+   "hz": 11025,
+   "channels": 1,
+   "peakDb": -3.6,
+   "meanDb": -16.8,
+   "louderThan": 63
+  },
+  "baka": {
+   "seconds": 9.73,
+   "bytes": 123784,
+   "kbps": 102,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5.6,
+   "meanDb": -22.8,
+   "louderThan": 28
+  },
+  "ballerina-cappuccina": {
+   "seconds": 13.77,
+   "bytes": 175596,
+   "kbps": 102,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.1,
+   "meanDb": -17.2,
+   "louderThan": 60
+  },
+  "balloon-pop": {
+   "seconds": 0.46,
+   "bytes": 4142,
+   "kbps": 71,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.5,
+   "meanDb": -14.6,
+   "louderThan": 74
+  },
+  "banana-cat-cry": {
+   "seconds": 5.7,
+   "bytes": 35935,
+   "kbps": 50,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -7,
+   "meanDb": -21.8,
+   "louderThan": 33
+  },
+  "bark-fart": {
+   "seconds": 1.65,
+   "bytes": 21566,
+   "kbps": 105,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -4.5,
+   "meanDb": -18.1,
+   "louderThan": 55
+  },
+  "bass-drop": {
+   "seconds": 3.31,
+   "bytes": 28790,
+   "kbps": 70,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -3.6,
+   "meanDb": -6,
+   "louderThan": 96
+  },
+  "bazinga": {
+   "seconds": 0.78,
+   "bytes": 7023,
+   "kbps": 72,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -0.4,
+   "meanDb": -15.2,
+   "louderThan": 70
+  },
+  "biden-soda": {
+   "seconds": 2.93,
+   "bytes": 31340,
+   "kbps": 86,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -13.1,
+   "meanDb": -22.6,
+   "louderThan": 29
+  },
+  "bing-chilling": {
+   "seconds": 12.36,
+   "bytes": 197712,
+   "kbps": 128,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -10.5,
+   "louderThan": 86
+  },
+  "bird-is-the-word": {
+   "seconds": 23.7,
+   "bytes": 222729,
+   "kbps": 75,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.5,
+   "meanDb": -17.1,
+   "louderThan": 61
+  },
+  "birds-chirping": {
+   "seconds": 6.97,
+   "bytes": 89157,
+   "kbps": 102,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5.1,
+   "meanDb": -25.7,
+   "louderThan": 18
+  },
+  "bite": {
+   "seconds": 0.23,
+   "bytes": 2937,
+   "kbps": 103,
+   "hz": 48000,
+   "channels": 1,
+   "peakDb": 0,
+   "meanDb": -9.6,
+   "louderThan": 89
+  },
+  "blink": {
+   "seconds": 0.67,
+   "bytes": 4762,
+   "kbps": 57,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -22.2,
+   "louderThan": 31
+  },
+  "boi-what-the-hell": {
+   "seconds": 1.16,
+   "bytes": 10665,
+   "kbps": 73,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.1,
+   "meanDb": -10,
+   "louderThan": 88
+  },
+  "bomb-planted": {
+   "seconds": 1.62,
+   "bytes": 17556,
+   "kbps": 87,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5.4,
+   "meanDb": -23.1,
+   "louderThan": 26
+  },
+  "bombardiro-crocodilo": {
+   "seconds": 7.67,
+   "bytes": 113538,
+   "kbps": 118,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1,
+   "meanDb": -16.9,
+   "louderThan": 62
+  },
+  "bombastic-side-eye": {
+   "seconds": 6.47,
+   "bytes": 101457,
+   "kbps": 125,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -13.2,
+   "louderThan": 79
+  },
+  "bomboclat": {
+   "seconds": 1.18,
+   "bytes": 10982,
+   "kbps": 75,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.3,
+   "meanDb": -14.1,
+   "louderThan": 76
+  },
+  "bone-crack": {
+   "seconds": 1.07,
+   "bytes": 10248,
+   "kbps": 77,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1,
+   "meanDb": -23.5,
+   "louderThan": 25
+  },
+  "bonk": {
+   "seconds": 0.43,
+   "bytes": 3663,
+   "kbps": 68,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -0.9,
+   "meanDb": -15.5,
+   "louderThan": 69
+  },
+  "booing": {
+   "seconds": 10.14,
+   "bytes": 81173,
+   "kbps": 64,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -4.6,
+   "meanDb": -17.3,
+   "louderThan": 60
+  },
+  "boop": {
+   "seconds": 0.35,
+   "bytes": 2361,
+   "kbps": 54,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -17.7,
+   "meanDb": -22,
+   "louderThan": 32
+  },
+  "boowomp": {
+   "seconds": 1.44,
+   "bytes": 7915,
+   "kbps": 44,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.4,
+   "meanDb": -22.2,
+   "louderThan": 31
+  },
+  "bowling-sound": {
+   "seconds": 1.28,
+   "bytes": 9537,
+   "kbps": 60,
+   "hz": 22050,
+   "channels": 1,
+   "peakDb": -1.3,
+   "meanDb": -21.1,
+   "louderThan": 37
+  },
+  "brain-fart-reverb": {
+   "seconds": 3.04,
+   "bytes": 28291,
+   "kbps": 74,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.4,
+   "meanDb": -17.6,
+   "louderThan": 58
+  },
+  "brr-brr-patapim": {
+   "seconds": 10.57,
+   "bytes": 164580,
+   "kbps": 125,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.9,
+   "meanDb": -19.7,
+   "louderThan": 45
+  },
+  "bruh": {
+   "seconds": 0.34,
+   "bytes": 4605,
+   "kbps": 110,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -5.3,
+   "meanDb": -15.2,
+   "louderThan": 70
+  },
+  "burger-king-foot-lettuce": {
+   "seconds": 8.48,
+   "bytes": 69770,
+   "kbps": 66,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -8.9,
+   "meanDb": -24.9,
+   "louderThan": 20
+  },
+  "burst-fart": {
+   "seconds": 1.23,
+   "bytes": 21204,
+   "kbps": 138,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.4,
+   "meanDb": -21,
+   "louderThan": 38
+  },
+  "busy-signal": {
+   "seconds": 2.25,
+   "bytes": 11494,
+   "kbps": 41,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -1.8,
+   "meanDb": -9.7,
+   "louderThan": 89
+  },
+  "bye-bye-mewing": {
+   "seconds": 15.91,
+   "bytes": 225006,
+   "kbps": 113,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -11.5,
+   "louderThan": 84
+  },
+  "c00lkidd-gotcha": {
+   "seconds": 0.97,
+   "bytes": 13004,
+   "kbps": 107,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -5.5,
+   "meanDb": -23.8,
+   "louderThan": 24
+  },
+  "c00lkidd-intro": {
+   "seconds": 4.94,
+   "bytes": 61843,
+   "kbps": 100,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -1,
+   "meanDb": -16.7,
+   "louderThan": 64
+  },
+  "c00lkidd-laugh": {
+   "seconds": 9.49,
+   "bytes": 111024,
+   "kbps": 94,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -9.2,
+   "meanDb": -25.2,
+   "louderThan": 20
+  },
+  "camera-flash": {
+   "seconds": 2.02,
+   "bytes": 25104,
+   "kbps": 99,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.3,
+   "meanDb": -25.3,
+   "louderThan": 19
+  },
+  "campus-fire-alarm": {
+   "seconds": 10.78,
+   "bytes": 140848,
+   "kbps": 105,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -4.9,
+   "meanDb": -20.1,
+   "louderThan": 42
+  },
+  "can-we-get-much-higher": {
+   "seconds": 21.41,
+   "bytes": 255586,
+   "kbps": 95,
+   "hz": 24000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -9.3,
+   "louderThan": 90
+  },
+  "cappuccino-assassino": {
+   "seconds": 17.55,
+   "bytes": 224285,
+   "kbps": 102,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.7,
+   "meanDb": -17.8,
+   "louderThan": 56
+  },
+  "cartoon-boing": {
+   "seconds": 1.56,
+   "bytes": 9862,
+   "kbps": 51,
+   "hz": 22050,
+   "channels": 2,
+   "peakDb": -0.7,
+   "meanDb": -18.7,
+   "louderThan": 51
+  },
+  "cartoon-slip": {
+   "seconds": 0.2,
+   "bytes": 3393,
+   "kbps": 137,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.8,
+   "meanDb": -13.9,
+   "louderThan": 77
+  },
+  "cash-register": {
+   "seconds": 2.43,
+   "bytes": 17382,
+   "kbps": 57,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -6.7,
+   "meanDb": -28.6,
+   "louderThan": 10
+  },
+  "cat-laugh": {
+   "seconds": 3.63,
+   "bytes": 58449,
+   "kbps": 129,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -8.1,
+   "louderThan": 93
+  },
+  "cat-meow": {
+   "seconds": 4,
+   "bytes": 58032,
+   "kbps": 116,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.3,
+   "meanDb": -19.3,
+   "louderThan": 48
+  },
+  "cat-purring": {
+   "seconds": 11.9,
+   "bytes": 129904,
+   "kbps": 87,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -9,
+   "meanDb": -26.4,
+   "louderThan": 15
+  },
+  "cell-phone-ringing": {
+   "seconds": 10.24,
+   "bytes": 85646,
+   "kbps": 67,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -8.4,
+   "meanDb": -19.6,
+   "louderThan": 46
+  },
+  "censor-bleep": {
+   "seconds": 1,
+   "bytes": 4831,
+   "kbps": 39,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -17.8,
+   "meanDb": -21.4,
+   "louderThan": 36
+  },
+  "charlie-brown-teacher": {
+   "seconds": 10.1,
+   "bytes": 190683,
+   "kbps": 151,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -3.5,
+   "meanDb": -22.1,
+   "louderThan": 31
+  },
+  "chewbacca": {
+   "seconds": 1.62,
+   "bytes": 13292,
+   "kbps": 66,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -1.1,
+   "meanDb": -10.3,
+   "louderThan": 87
+  },
+  "chicken-cluck": {
+   "seconds": 2.42,
+   "bytes": 30306,
+   "kbps": 100,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -15,
+   "louderThan": 71
+  },
+  "chicken-jockey": {
+   "seconds": 3.54,
+   "bytes": 28435,
+   "kbps": 64,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -3.1,
+   "meanDb": -19.8,
+   "louderThan": 44
+  },
+  "chill-guy": {
+   "seconds": 8.79,
+   "bytes": 124171,
+   "kbps": 113,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -14.5,
+   "meanDb": -29.2,
+   "louderThan": 9
+  },
+  "church-fart": {
+   "seconds": 6.9,
+   "bytes": 156862,
+   "kbps": 182,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -15.7,
+   "louderThan": 68
+  },
+  "cingular-att-ringtone": {
+   "seconds": 7.51,
+   "bytes": 66315,
+   "kbps": 71,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -5.7,
+   "meanDb": -18.7,
+   "louderThan": 51
+  },
+  "clap-clap": {
+   "seconds": 2.14,
+   "bytes": 38150,
+   "kbps": 143,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -2.6,
+   "meanDb": -15.2,
+   "louderThan": 70
+  },
+  "clash-of-clans-intro": {
+   "seconds": 5.22,
+   "bytes": 48162,
+   "kbps": 74,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.4,
+   "meanDb": -16.5,
+   "louderThan": 65
+  },
+  "clash-royale-laugh": {
+   "seconds": 1.23,
+   "bytes": 11104,
+   "kbps": 72,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.8,
+   "meanDb": -17.2,
+   "louderThan": 60
+  },
+  "clown-horn": {
+   "seconds": 3.37,
+   "bytes": 22396,
+   "kbps": 53,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.9,
+   "meanDb": -15.3,
+   "louderThan": 70
+  },
+  "coin-collect": {
+   "seconds": 0.47,
+   "bytes": 2934,
+   "kbps": 50,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -17.8,
+   "meanDb": -21.9,
+   "louderThan": 32
+  },
+  "concrete-sliding": {
+   "seconds": 4.62,
+   "bytes": 44881,
+   "kbps": 78,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -4.5,
+   "meanDb": -17.8,
+   "louderThan": 56
+  },
+  "confetti-pop": {
+   "seconds": 1.78,
+   "bytes": 15089,
+   "kbps": 68,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -12.7,
+   "meanDb": -31.7,
+   "louderThan": 5
+  },
+  "connection-terminated": {
+   "seconds": 2.15,
+   "bytes": 21640,
+   "kbps": 80,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.1,
+   "meanDb": -16.9,
+   "louderThan": 62
+  },
+  "core-sound": {
+   "seconds": 0.7,
+   "bytes": 10253,
+   "kbps": 118,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -9.2,
+   "meanDb": -15.3,
+   "louderThan": 70
+  },
+  "correct-buzzer-loud": {
+   "seconds": 1.16,
+   "bytes": 10365,
+   "kbps": 71,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -1.7,
+   "meanDb": -9.2,
+   "louderThan": 91
+  },
+  "correct-ding": {
+   "seconds": 0.91,
+   "bytes": 7569,
+   "kbps": 66,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -14.6,
+   "meanDb": -27.1,
+   "louderThan": 14
+  },
+  "countdown-beeps": {
+   "seconds": 2.2,
+   "bytes": 11104,
+   "kbps": 40,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -3,
+   "meanDb": -10,
+   "louderThan": 88
+  },
+  "cow-moo": {
+   "seconds": 11.24,
+   "bytes": 86557,
+   "kbps": 62,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -4.7,
+   "meanDb": -20.1,
+   "louderThan": 42
+  },
+  "creepy-i-see-you": {
+   "seconds": 2.9,
+   "bytes": 39069,
+   "kbps": 108,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -15.5,
+   "louderThan": 69
+  },
+  "cricket-silence": {
+   "seconds": 4.44,
+   "bytes": 40130,
+   "kbps": 72,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -9.9,
+   "meanDb": -26.2,
+   "louderThan": 15
+  },
+  "crowd-cheering": {
+   "seconds": 4.99,
+   "bytes": 43688,
+   "kbps": 70,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -8.2,
+   "meanDb": -21.5,
+   "louderThan": 36
+  },
+  "daddy-chill": {
+   "seconds": 1.09,
+   "bytes": 10707,
+   "kbps": 79,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10.3,
+   "meanDb": -27.6,
+   "louderThan": 11
+  },
+  "damn": {
+   "seconds": 3.74,
+   "bytes": 37035,
+   "kbps": 79,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10.3,
+   "meanDb": -25.8,
+   "louderThan": 18
+  },
+  "danger-alarm": {
+   "seconds": 15.19,
+   "bytes": 143733,
+   "kbps": 76,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -5.9,
+   "louderThan": 96
+  },
+  "default-dance": {
+   "seconds": 7,
+   "bytes": 126082,
+   "kbps": 144,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -2,
+   "louderThan": 99
+  },
+  "deltarune-explosion": {
+   "seconds": 2.07,
+   "bytes": 13565,
+   "kbps": 53,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5.2,
+   "meanDb": -12.6,
+   "louderThan": 81
+  },
+  "detroit-smash": {
+   "seconds": 7.16,
+   "bytes": 120762,
+   "kbps": 135,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -5.6,
+   "meanDb": -21.2,
+   "louderThan": 37
+  },
+  "dial-tone": {
+   "seconds": 1.2,
+   "bytes": 5637,
+   "kbps": 38,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -17.8,
+   "meanDb": -24.6,
+   "louderThan": 21
+  },
+  "dial-up-sound": {
+   "seconds": 6.16,
+   "bytes": 43979,
+   "kbps": 57,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -15.4,
+   "meanDb": -29.2,
+   "louderThan": 9
+  },
+  "dial-up": {
+   "seconds": 6.16,
+   "bytes": 43979,
+   "kbps": 57,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -15.4,
+   "meanDb": -29.2,
+   "louderThan": 9
+  },
+  "digital-glitch": {
+   "seconds": 1.23,
+   "bytes": 18390,
+   "kbps": 120,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.3,
+   "meanDb": -18.2,
+   "louderThan": 54
+  },
+  "ding-dong-eat-it-up": {
+   "seconds": 6.88,
+   "bytes": 71338,
+   "kbps": 83,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -5.2,
+   "louderThan": 97
+  },
+  "ding": {
+   "seconds": 2.95,
+   "bytes": 15903,
+   "kbps": 43,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -6.8,
+   "meanDb": -26.2,
+   "louderThan": 15
+  },
+  "directed-by-michael-bay": {
+   "seconds": 8.81,
+   "bytes": 130756,
+   "kbps": 119,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.4,
+   "meanDb": -12.4,
+   "louderThan": 82
+  },
+  "discord-join": {
+   "seconds": 1.28,
+   "bytes": 13926,
+   "kbps": 87,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.3,
+   "meanDb": -17.8,
+   "louderThan": 56
+  },
+  "discord-kitten": {
+   "seconds": 2.33,
+   "bytes": 21803,
+   "kbps": 75,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -14.6,
+   "meanDb": -36.2,
+   "louderThan": 2
+  },
+  "discord-leave": {
+   "seconds": 1.16,
+   "bytes": 27228,
+   "kbps": 187,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.1,
+   "meanDb": -17.1,
+   "louderThan": 61
+  },
+  "discord-notification": {
+   "seconds": 0.48,
+   "bytes": 5109,
+   "kbps": 86,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.9,
+   "meanDb": -16.2,
+   "louderThan": 66
+  },
+  "discord-ping": {
+   "seconds": 0.61,
+   "bytes": 28233,
+   "kbps": 367,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.3,
+   "meanDb": -17.8,
+   "louderThan": 56
+  },
+  "discord-troll": {
+   "seconds": 3.01,
+   "bytes": 32788,
+   "kbps": 87,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.7,
+   "meanDb": -18.3,
+   "louderThan": 53
+  },
+  "dog-laugh": {
+   "seconds": 5.19,
+   "bytes": 70329,
+   "kbps": 108,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -8.6,
+   "louderThan": 92
+  },
+  "dog-whistle": {
+   "seconds": 13.34,
+   "bytes": 113153,
+   "kbps": 68,
+   "hz": 48000,
+   "channels": 1,
+   "peakDb": 0,
+   "meanDb": -4.8,
+   "louderThan": 98
+  },
+  "doge-bonk": {
+   "seconds": 2.11,
+   "bytes": 10071,
+   "kbps": 38,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -0.8,
+   "meanDb": -22.4,
+   "louderThan": 30
+  },
+  "doofenshmirtz-evil-incorporated": {
+   "seconds": 4.91,
+   "bytes": 42174,
+   "kbps": 69,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -7.8,
+   "meanDb": -23,
+   "louderThan": 27
+  },
+  "door-knock": {
+   "seconds": 9.14,
+   "bytes": 67631,
+   "kbps": 59,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -6.4,
+   "meanDb": -30.8,
+   "louderThan": 7
+  },
+  "door-slam": {
+   "seconds": 1.83,
+   "bytes": 12264,
+   "kbps": 53,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.4,
+   "meanDb": -20.4,
+   "louderThan": 40
+  },
+  "doorbell": {
+   "seconds": 1.6,
+   "bytes": 7772,
+   "kbps": 39,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -2.1,
+   "meanDb": -14.2,
+   "louderThan": 75
+  },
+  "double-kill": {
+   "seconds": 1.5,
+   "bytes": 20824,
+   "kbps": 111,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -5.1,
+   "meanDb": -15,
+   "louderThan": 71
+  },
+  "drum-roll": {
+   "seconds": 4.16,
+   "bytes": 55589,
+   "kbps": 107,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.5,
+   "meanDb": -21.1,
+   "louderThan": 37
+  },
+  "duck-quack": {
+   "seconds": 2.36,
+   "bytes": 20414,
+   "kbps": 69,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.9,
+   "meanDb": -17.8,
+   "louderThan": 56
+  },
+  "dumb-patrick": {
+   "seconds": 25.66,
+   "bytes": 281000,
+   "kbps": 88,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.7,
+   "meanDb": -16.5,
+   "louderThan": 65
+  },
+  "dun-dun-dun": {
+   "seconds": 5.12,
+   "bytes": 74857,
+   "kbps": 117,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -13.8,
+   "louderThan": 77
+  },
+  "duolingo-correct": {
+   "seconds": 0.88,
+   "bytes": 13413,
+   "kbps": 122,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -11,
+   "meanDb": -31.1,
+   "louderThan": 6
+  },
+  "duolingo-wrong": {
+   "seconds": 1.28,
+   "bytes": 9033,
+   "kbps": 56,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10.9,
+   "meanDb": -29.2,
+   "louderThan": 9
+  },
+  "ea-sports": {
+   "seconds": 4.04,
+   "bytes": 26674,
+   "kbps": 53,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.2,
+   "meanDb": -19.2,
+   "louderThan": 49
+  },
+  "eagle-screech": {
+   "seconds": 2.65,
+   "bytes": 22002,
+   "kbps": 66,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.6,
+   "meanDb": -13.8,
+   "louderThan": 77
+  },
+  "ear-ringing": {
+   "seconds": 15.2,
+   "bytes": 86599,
+   "kbps": 46,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -14.8,
+   "meanDb": -21.3,
+   "louderThan": 36
+  },
+  "emergency-meeting": {
+   "seconds": 3.2,
+   "bytes": 31447,
+   "kbps": 78,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -5.8,
+   "meanDb": -23,
+   "louderThan": 27
+  },
+  "emoji-scream": {
+   "seconds": 1.53,
+   "bytes": 20842,
+   "kbps": 109,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -5.7,
+   "louderThan": 96
+  },
+  "emotional-damage": {
+   "seconds": 3.32,
+   "bytes": 33668,
+   "kbps": 81,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.6,
+   "meanDb": -12.7,
+   "louderThan": 81
+  },
+  "encara-messi": {
+   "seconds": 11.04,
+   "bytes": 107771,
+   "kbps": 78,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5.3,
+   "meanDb": -17.7,
+   "louderThan": 57
+  },
+  "enemy-spotted": {
+   "seconds": 1.54,
+   "bytes": 15522,
+   "kbps": 81,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -5.8,
+   "meanDb": -19.6,
+   "louderThan": 46
+  },
+  "english-or-spanish": {
+   "seconds": 9.49,
+   "bytes": 89525,
+   "kbps": 75,
+   "hz": 24000,
+   "channels": 2,
+   "peakDb": -4.7,
+   "meanDb": -14.7,
+   "louderThan": 73
+  },
+  "erm-what-the-sigma": {
+   "seconds": 1.39,
+   "bytes": 14493,
+   "kbps": 83,
+   "hz": 48000,
+   "channels": 1,
+   "peakDb": 0,
+   "meanDb": -16.1,
+   "louderThan": 67
+  },
+  "eww-brother-eww": {
+   "seconds": 10.98,
+   "bytes": 97185,
+   "kbps": 71,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -6.6,
+   "meanDb": -26.1,
+   "louderThan": 16
+  },
+  "explosion": {
+   "seconds": 1.51,
+   "bytes": 27642,
+   "kbps": 146,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -3.2,
+   "louderThan": 99
+  },
+  "extra-life": {
+   "seconds": 0.52,
+   "bytes": 3299,
+   "kbps": 51,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -17.8,
+   "meanDb": -21.8,
+   "louderThan": 33
+  },
+  "f1-box-box": {
+   "seconds": 1.09,
+   "bytes": 11030,
+   "kbps": 81,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -12.6,
+   "meanDb": -27.6,
+   "louderThan": 11
+  },
+  "facebook-notification": {
+   "seconds": 1.65,
+   "bytes": 10971,
+   "kbps": 53,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5.6,
+   "meanDb": -27.5,
+   "louderThan": 12
+  },
+  "facetime-call": {
+   "seconds": 6.69,
+   "bytes": 50152,
+   "kbps": 60,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -6.1,
+   "meanDb": -21,
+   "louderThan": 38
+  },
+  "facetime-connect": {
+   "seconds": 0.67,
+   "bytes": 4741,
+   "kbps": 56,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -21.4,
+   "meanDb": -34.5,
+   "louderThan": 2
+  },
+  "facetime-hang-up": {
+   "seconds": 2.48,
+   "bytes": 12883,
+   "kbps": 41,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -7.6,
+   "meanDb": -26.3,
+   "louderThan": 15
+  },
+  "fahhh-earrape": {
+   "seconds": 1.93,
+   "bytes": 31884,
+   "kbps": 132,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -0.9,
+   "louderThan": 100
+  },
+  "fahhh-loud": {
+   "seconds": 1.93,
+   "bytes": 31130,
+   "kbps": 129,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -5.1,
+   "louderThan": 97
+  },
+  "fahhh-pump": {
+   "seconds": 2.11,
+   "bytes": 19725,
+   "kbps": 75,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -6.8,
+   "meanDb": -18.2,
+   "louderThan": 54
+  },
+  "fahhh": {
+   "seconds": 2.28,
+   "bytes": 34068,
+   "kbps": 120,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -15.2,
+   "meanDb": -33,
+   "louderThan": 4
+  },
+  "fart-with-reverb": {
+   "seconds": 3.2,
+   "bytes": 37273,
+   "kbps": 93,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.3,
+   "meanDb": -19.7,
+   "louderThan": 45
+  },
+  "fart": {
+   "seconds": 16.13,
+   "bytes": 160581,
+   "kbps": 80,
+   "hz": 48000,
+   "channels": 1,
+   "peakDb": 0,
+   "meanDb": -24.5,
+   "louderThan": 22
+  },
+  "fbi-open-up": {
+   "seconds": 11.45,
+   "bytes": 139114,
+   "kbps": 97,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -9.5,
+   "louderThan": 90
+  },
+  "fein": {
+   "seconds": 13.39,
+   "bytes": 268188,
+   "kbps": 160,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -7.8,
+   "louderThan": 94
+  },
+  "fire-in-the-hole": {
+   "seconds": 1.92,
+   "bytes": 24717,
+   "kbps": 103,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -2.5,
+   "meanDb": -17.5,
+   "louderThan": 59
+  },
+  "flickering-neon": {
+   "seconds": 18.1,
+   "bytes": 136775,
+   "kbps": 60,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.7,
+   "meanDb": -33.2,
+   "louderThan": 3
+  },
+  "flightreacts-laugh": {
+   "seconds": 3.58,
+   "bytes": 27310,
+   "kbps": 61,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -8.8,
+   "louderThan": 91
+  },
+  "fnaf-1-door-sound": {
+   "seconds": 2.25,
+   "bytes": 15152,
+   "kbps": 54,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.3,
+   "meanDb": -25.1,
+   "louderThan": 20
+  },
+  "fnaf-2-jumpscare": {
+   "seconds": 1.78,
+   "bytes": 17205,
+   "kbps": 78,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -1.7,
+   "meanDb": -13.3,
+   "louderThan": 79
+  },
+  "fnaf-2-scream": {
+   "seconds": 1.7,
+   "bytes": 16719,
+   "kbps": 79,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -5.2,
+   "louderThan": 97
+  },
+  "fnaf-3-jumpscare": {
+   "seconds": 1.83,
+   "bytes": 19752,
+   "kbps": 86,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -11.7,
+   "louderThan": 83
+  },
+  "fnaf-4-jumpscare": {
+   "seconds": 2.46,
+   "bytes": 31845,
+   "kbps": 104,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -10.7,
+   "louderThan": 86
+  },
+  "fnaf-6-jumpscare": {
+   "seconds": 4.44,
+   "bytes": 41595,
+   "kbps": 75,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -13.7,
+   "louderThan": 78
+  },
+  "fnaf-6am": {
+   "seconds": 10.98,
+   "bytes": 94816,
+   "kbps": 69,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5,
+   "meanDb": -21.8,
+   "louderThan": 33
+  },
+  "fnaf-balloon-boy-hello": {
+   "seconds": 1.36,
+   "bytes": 10217,
+   "kbps": 60,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.7,
+   "meanDb": -20.9,
+   "louderThan": 39
+  },
+  "fnaf-camera-flip": {
+   "seconds": 0.51,
+   "bytes": 5375,
+   "kbps": 84,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.7,
+   "meanDb": -23.1,
+   "louderThan": 26
+  },
+  "fnaf-clank": {
+   "seconds": 8.17,
+   "bytes": 130983,
+   "kbps": 128,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.8,
+   "meanDb": -13.3,
+   "louderThan": 79
+  },
+  "fnaf-door": {
+   "seconds": 2.25,
+   "bytes": 15152,
+   "kbps": 54,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.3,
+   "meanDb": -25.1,
+   "louderThan": 20
+  },
+  "fnaf-foxy-run": {
+   "seconds": 2.62,
+   "bytes": 25078,
+   "kbps": 77,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.5,
+   "meanDb": -26.6,
+   "louderThan": 15
+  },
+  "fnaf-freddy-laugh": {
+   "seconds": 21.06,
+   "bytes": 141891,
+   "kbps": 54,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.7,
+   "meanDb": -21.7,
+   "louderThan": 35
+  },
+  "fnaf-jumpscare": {
+   "seconds": 5.28,
+   "bytes": 51905,
+   "kbps": 79,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.9,
+   "meanDb": -11.5,
+   "louderThan": 84
+  },
+  "fnaf-opening-camera": {
+   "seconds": 0.51,
+   "bytes": 5375,
+   "kbps": 84,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.7,
+   "meanDb": -23.1,
+   "louderThan": 26
+  },
+  "fnaf-phone-guy": {
+   "seconds": 23.68,
+   "bytes": 211797,
+   "kbps": 72,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -6.8,
+   "meanDb": -22.9,
+   "louderThan": 28
+  },
+  "fnaf-yay": {
+   "seconds": 3.42,
+   "bytes": 32115,
+   "kbps": 75,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.4,
+   "meanDb": -18.5,
+   "louderThan": 53
+  },
+  "footsteps-approaching": {
+   "seconds": 5.62,
+   "bytes": 47114,
+   "kbps": 67,
+   "hz": 48000,
+   "channels": 1,
+   "peakDb": -7.9,
+   "meanDb": -36.2,
+   "louderThan": 2
+  },
+  "fortnite-death": {
+   "seconds": 0.98,
+   "bytes": 6921,
+   "kbps": 56,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -4,
+   "meanDb": -18.2,
+   "louderThan": 54
+  },
+  "fortnite-knocked": {
+   "seconds": 1.18,
+   "bytes": 20785,
+   "kbps": 141,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -10.2,
+   "louderThan": 87
+  },
+  "fortnite-slurp-juice": {
+   "seconds": 4.29,
+   "bytes": 47583,
+   "kbps": 89,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.8,
+   "meanDb": -23.4,
+   "louderThan": 25
+  },
+  "frog-laugh": {
+   "seconds": 6.83,
+   "bytes": 56792,
+   "kbps": 67,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.8,
+   "meanDb": -18.2,
+   "louderThan": 54
+  },
+  "funk-drum-loop": {
+   "seconds": 8.36,
+   "bytes": 134829,
+   "kbps": 129,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -1.3,
+   "meanDb": -17.1,
+   "louderThan": 61
+  },
+  "funky-ehh": {
+   "seconds": 7.2,
+   "bytes": 87325,
+   "kbps": 97,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.7,
+   "meanDb": -19.1,
+   "louderThan": 49
+  },
+  "funny-fart": {
+   "seconds": 1.18,
+   "bytes": 12474,
+   "kbps": 85,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -1.9,
+   "meanDb": -23.2,
+   "louderThan": 26
+  },
+  "gahdayum-fart": {
+   "seconds": 3.52,
+   "bytes": 44586,
+   "kbps": 101,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -3,
+   "meanDb": -17.4,
+   "louderThan": 60
+  },
+  "game-boy-advance-startup": {
+   "seconds": 4.65,
+   "bytes": 44718,
+   "kbps": 77,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5.2,
+   "meanDb": -23.7,
+   "louderThan": 24
+  },
+  "game-over": {
+   "seconds": 1.45,
+   "bytes": 7095,
+   "kbps": 39,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -17.4,
+   "meanDb": -21.8,
+   "louderThan": 33
+  },
+  "gegagedigedagedago": {
+   "seconds": 7.65,
+   "bytes": 67487,
+   "kbps": 71,
+   "hz": 48000,
+   "channels": 1,
+   "peakDb": -9,
+   "meanDb": -21.9,
+   "louderThan": 32
+  },
+  "geometry-dash-buy-item": {
+   "seconds": 1.31,
+   "bytes": 11096,
+   "kbps": 68,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": 0,
+   "meanDb": -17,
+   "louderThan": 61
+  },
+  "geometry-dash-chest-open": {
+   "seconds": 0.71,
+   "bytes": 9639,
+   "kbps": 109,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1,
+   "meanDb": -27.1,
+   "louderThan": 14
+  },
+  "geometry-dash-death": {
+   "seconds": 1.86,
+   "bytes": 11715,
+   "kbps": 51,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -1.7,
+   "meanDb": -20,
+   "louderThan": 43
+  },
+  "geometry-dash-level-complete": {
+   "seconds": 4.36,
+   "bytes": 33739,
+   "kbps": 62,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -1.9,
+   "meanDb": -19.5,
+   "louderThan": 47
+  },
+  "geometry-dash-secret-key": {
+   "seconds": 2.36,
+   "bytes": 24695,
+   "kbps": 84,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5.3,
+   "meanDb": -22,
+   "louderThan": 32
+  },
+  "geometry-dash-shards": {
+   "seconds": 1.51,
+   "bytes": 18418,
+   "kbps": 98,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.5,
+   "meanDb": -20.3,
+   "louderThan": 41
+  },
+  "get-out-tuco": {
+   "seconds": 1.03,
+   "bytes": 16317,
+   "kbps": 126,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -5.3,
+   "meanDb": -16.8,
+   "louderThan": 63
+  },
+  "giga-chad": {
+   "seconds": 20,
+   "bytes": 306938,
+   "kbps": 123,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -9.4,
+   "louderThan": 90
+  },
+  "gjallarhorn": {
+   "seconds": 2.42,
+   "bytes": 20019,
+   "kbps": 66,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -2.5,
+   "meanDb": -12.2,
+   "louderThan": 82
+  },
+  "globglogabgalab": {
+   "seconds": 4.9,
+   "bytes": 62477,
+   "kbps": 102,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -15.9,
+   "meanDb": -29.5,
+   "louderThan": 8
+  },
+  "glue": {
+   "seconds": 3.04,
+   "bytes": 22205,
+   "kbps": 58,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -1.1,
+   "meanDb": -13.3,
+   "louderThan": 79
+  },
+  "goal-horn": {
+   "seconds": 3,
+   "bytes": 36568,
+   "kbps": 98,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -10,
+   "louderThan": 88
+  },
+  "goalllll": {
+   "seconds": 45.02,
+   "bytes": 722869,
+   "kbps": 128,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -12.4,
+   "louderThan": 82
+  },
+  "gojo-domain-expansion": {
+   "seconds": 9.81,
+   "bytes": 293142,
+   "kbps": 239,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -4,
+   "meanDb": -20.5,
+   "louderThan": 40
+  },
+  "goku-drip": {
+   "seconds": 4.85,
+   "bytes": 78914,
+   "kbps": 130,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.8,
+   "meanDb": -17,
+   "louderThan": 61
+  },
+  "goku-yelling": {
+   "seconds": 9.46,
+   "bytes": 130168,
+   "kbps": 110,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -3.7,
+   "louderThan": 98
+  },
+  "goo-goo-ga-ga": {
+   "seconds": 14.4,
+   "bytes": 140442,
+   "kbps": 78,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.5,
+   "meanDb": -21.8,
+   "louderThan": 33
+  },
+  "goofy-ahh": {
+   "seconds": 32.11,
+   "bytes": 298078,
+   "kbps": 74,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -7.5,
+   "louderThan": 95
+  },
+  "goofy-baby": {
+   "seconds": 5.3,
+   "bytes": 66501,
+   "kbps": 100,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.8,
+   "meanDb": -18.2,
+   "louderThan": 54
+  },
+  "goofy-car-horn": {
+   "seconds": 14.58,
+   "bytes": 202054,
+   "kbps": 111,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -8.4,
+   "louderThan": 92
+  },
+  "goofy-dora": {
+   "seconds": 3.72,
+   "bytes": 58352,
+   "kbps": 125,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.9,
+   "meanDb": -16.6,
+   "louderThan": 64
+  },
+  "goofy-running": {
+   "seconds": 1.71,
+   "bytes": 24741,
+   "kbps": 116,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.3,
+   "meanDb": -14.4,
+   "louderThan": 74
+  },
+  "goofy-spongebob": {
+   "seconds": 3.38,
+   "bytes": 48878,
+   "kbps": 116,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.1,
+   "meanDb": -14.7,
+   "louderThan": 73
+  },
+  "goofy-yell": {
+   "seconds": 2.42,
+   "bytes": 13070,
+   "kbps": 43,
+   "hz": 24000,
+   "channels": 2,
+   "peakDb": -5.6,
+   "meanDb": -19,
+   "louderThan": 50
+  },
+  "grindr-notification": {
+   "seconds": 1.05,
+   "bytes": 7034,
+   "kbps": 54,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -1.8,
+   "meanDb": -20.4,
+   "louderThan": 40
+  },
+  "groan-tube": {
+   "seconds": 0.86,
+   "bytes": 14967,
+   "kbps": 139,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -3.3,
+   "meanDb": -18.6,
+   "louderThan": 51
+  },
+  "gta-notification": {
+   "seconds": 1.5,
+   "bytes": 17829,
+   "kbps": 95,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -1.4,
+   "meanDb": -26.7,
+   "louderThan": 15
+  },
+  "gta-wasted": {
+   "seconds": 7.76,
+   "bytes": 90335,
+   "kbps": 93,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.4,
+   "meanDb": -21.4,
+   "louderThan": 36
+  },
+  "gun-reload": {
+   "seconds": 1.04,
+   "bytes": 9038,
+   "kbps": 69,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -8.8,
+   "meanDb": -31,
+   "louderThan": 6
+  },
+  "gunshot": {
+   "seconds": 1.38,
+   "bytes": 7034,
+   "kbps": 41,
+   "hz": 22050,
+   "channels": 1,
+   "peakDb": 0,
+   "meanDb": -7.2,
+   "louderThan": 95
+  },
+  "gunshots": {
+   "seconds": 4.78,
+   "bytes": 43896,
+   "kbps": 73,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": 0,
+   "meanDb": -9.9,
+   "louderThan": 88
+  },
+  "guy-yelling-among-us": {
+   "seconds": 0.88,
+   "bytes": 8287,
+   "kbps": 76,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": 0,
+   "meanDb": -4.5,
+   "louderThan": 98
+  },
+  "gyatt": {
+   "seconds": 7.74,
+   "bytes": 85640,
+   "kbps": 89,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.8,
+   "meanDb": -17.9,
+   "louderThan": 56
+  },
+  "hamood-habibi": {
+   "seconds": 4.92,
+   "bytes": 37084,
+   "kbps": 60,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": 0,
+   "meanDb": -14.1,
+   "louderThan": 76
+  },
+  "handgun-cocking": {
+   "seconds": 0.93,
+   "bytes": 9049,
+   "kbps": 78,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -22.1,
+   "louderThan": 31
+  },
+  "happy-happy-happy": {
+   "seconds": 7.54,
+   "bytes": 142042,
+   "kbps": 151,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -14.9,
+   "louderThan": 72
+  },
+  "harry-maguire": {
+   "seconds": 1.75,
+   "bytes": 15210,
+   "kbps": 69,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -6.8,
+   "meanDb": -18.6,
+   "louderThan": 51
+  },
+  "hazbin-hotel-this-radio": {
+   "seconds": 3.74,
+   "bytes": 33052,
+   "kbps": 71,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -6.2,
+   "meanDb": -25.4,
+   "louderThan": 19
+  },
+  "he-knew": {
+   "seconds": 3.42,
+   "bytes": 34373,
+   "kbps": 80,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -6.2,
+   "meanDb": -29.1,
+   "louderThan": 9
+  },
+  "heartbeat": {
+   "seconds": 2.1,
+   "bytes": 9433,
+   "kbps": 36,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": 0,
+   "meanDb": -12.7,
+   "louderThan": 81
+  },
+  "heavy-applause": {
+   "seconds": 7.72,
+   "bytes": 136673,
+   "kbps": 142,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.5,
+   "meanDb": -19.9,
+   "louderThan": 44
+  },
+  "heheheha": {
+   "seconds": 2.36,
+   "bytes": 20414,
+   "kbps": 69,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.9,
+   "meanDb": -17.8,
+   "louderThan": 56
+  },
+  "hell-naw": {
+   "seconds": 0.98,
+   "bytes": 7880,
+   "kbps": 65,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -17.9,
+   "meanDb": -27.4,
+   "louderThan": 13
+  },
+  "hello-moto": {
+   "seconds": 17.56,
+   "bytes": 167705,
+   "kbps": 76,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -4.5,
+   "meanDb": -22.7,
+   "louderThan": 29
+  },
+  "hello-there-obi-wan": {
+   "seconds": 1.09,
+   "bytes": 11904,
+   "kbps": 87,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -7.4,
+   "meanDb": -27.5,
+   "louderThan": 12
+  },
+  "hello-there": {
+   "seconds": 1.09,
+   "bytes": 11904,
+   "kbps": 87,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -7.4,
+   "meanDb": -27.5,
+   "louderThan": 12
+  },
+  "here-we-go-again": {
+   "seconds": 3.06,
+   "bytes": 920387,
+   "kbps": 2406,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -12.6,
+   "meanDb": -29.1,
+   "louderThan": 9
+  },
+  "hhhaf": {
+   "seconds": 2.28,
+   "bytes": 33755,
+   "kbps": 119,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -14.6,
+   "meanDb": -33.4,
+   "louderThan": 3
+  },
+  "hitmarker": {
+   "seconds": 0.07,
+   "bytes": 1654,
+   "kbps": 199,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -10.4,
+   "louderThan": 86
+  },
+  "hog-rider": {
+   "seconds": 2.67,
+   "bytes": 38028,
+   "kbps": 114,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -6.2,
+   "louderThan": 95
+  },
+  "homer-doh": {
+   "seconds": 14.71,
+   "bytes": 224238,
+   "kbps": 122,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -6.2,
+   "meanDb": -21.2,
+   "louderThan": 37
+  },
+  "homer-drops-his-donut-doh": {
+   "seconds": 14.71,
+   "bytes": 224238,
+   "kbps": 122,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -6.2,
+   "meanDb": -21.2,
+   "louderThan": 37
+  },
+  "homer-let-the-barts-out": {
+   "seconds": 21.42,
+   "bytes": 222262,
+   "kbps": 83,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.6,
+   "meanDb": -12.1,
+   "louderThan": 82
+  },
+  "horse-neigh": {
+   "seconds": 3.9,
+   "bytes": 28336,
+   "kbps": 58,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -7.3,
+   "meanDb": -22.6,
+   "louderThan": 29
+  },
+  "horse-noises": {
+   "seconds": 30.7,
+   "bytes": 470996,
+   "kbps": 123,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.9,
+   "meanDb": -24.6,
+   "louderThan": 21
+  },
+  "huh-cat": {
+   "seconds": 7.29,
+   "bytes": 40610,
+   "kbps": 45,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.2,
+   "meanDb": -16.8,
+   "louderThan": 63
+  },
+  "huh-dog": {
+   "seconds": 1.25,
+   "bytes": 7897,
+   "kbps": 50,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -11.7,
+   "meanDb": -25.8,
+   "louderThan": 18
+  },
+  "hype-fart": {
+   "seconds": 9.04,
+   "bytes": 129612,
+   "kbps": 115,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.7,
+   "meanDb": -17.7,
+   "louderThan": 57
+  },
+  "i-am-a-baby-67": {
+   "seconds": 8.75,
+   "bytes": 83880,
+   "kbps": 77,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -19.6,
+   "meanDb": -30.7,
+   "louderThan": 7
+  },
+  "i-am-god-digital-circus": {
+   "seconds": 11.42,
+   "bytes": 165856,
+   "kbps": 116,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -4.2,
+   "meanDb": -18.2,
+   "louderThan": 54
+  },
+  "i-am-god-the-amazing-digital-circus": {
+   "seconds": 11.42,
+   "bytes": 165856,
+   "kbps": 116,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -4.2,
+   "meanDb": -18.2,
+   "louderThan": 54
+  },
+  "i-am-the-globglogabgalab": {
+   "seconds": 4.9,
+   "bytes": 62477,
+   "kbps": 102,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -15.9,
+   "meanDb": -29.5,
+   "louderThan": 8
+  },
+  "i-got-this-fahhh": {
+   "seconds": 10.84,
+   "bytes": 168855,
+   "kbps": 125,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.3,
+   "meanDb": -16.4,
+   "louderThan": 66
+  },
+  "i-live-with-roaches": {
+   "seconds": 23.75,
+   "bytes": 301343,
+   "kbps": 101,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.7,
+   "meanDb": -15.5,
+   "louderThan": 69
+  },
+  "i-need-more-bullets": {
+   "seconds": 4.04,
+   "bytes": 46320,
+   "kbps": 92,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -10.6,
+   "louderThan": 86
+  },
+  "i-will-tear-you-to-pieces": {
+   "seconds": 3.91,
+   "bytes": 57685,
+   "kbps": 118,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.4,
+   "meanDb": -17.3,
+   "louderThan": 60
+  },
+  "ice-spice-son": {
+   "seconds": 16.35,
+   "bytes": 171048,
+   "kbps": 84,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -5.9,
+   "louderThan": 96
+  },
+  "im-freddy-fazbear": {
+   "seconds": 25.5,
+   "bytes": 371327,
+   "kbps": 116,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -5.7,
+   "meanDb": -19.1,
+   "louderThan": 49
+  },
+  "im-spongebob": {
+   "seconds": 1.36,
+   "bytes": 17086,
+   "kbps": 101,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -9.6,
+   "meanDb": -24.5,
+   "louderThan": 22
+  },
+  "incorrect-buzzer-loud": {
+   "seconds": 1.08,
+   "bytes": 10173,
+   "kbps": 75,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -9.6,
+   "louderThan": 89
+  },
+  "instagram-thud": {
+   "seconds": 1.25,
+   "bytes": 11441,
+   "kbps": 73,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.2,
+   "meanDb": -8.3,
+   "louderThan": 93
+  },
+  "instant-transmission": {
+   "seconds": 1.51,
+   "bytes": 11848,
+   "kbps": 63,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -4,
+   "meanDb": -17.5,
+   "louderThan": 59
+  },
+  "iphone-alarm": {
+   "seconds": 24.65,
+   "bytes": 200177,
+   "kbps": 65,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -4.6,
+   "meanDb": -23,
+   "louderThan": 27
+  },
+  "iphone-camera-shutter": {
+   "seconds": 0.9,
+   "bytes": 9218,
+   "kbps": 82,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.6,
+   "meanDb": -26.7,
+   "louderThan": 15
+  },
+  "iphone-notification": {
+   "seconds": 4.62,
+   "bytes": 25455,
+   "kbps": 44,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.8,
+   "meanDb": -26.8,
+   "louderThan": 14
+  },
+  "is-that-freddy-fazbear": {
+   "seconds": 10.12,
+   "bytes": 138139,
+   "kbps": 109,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -2.9,
+   "louderThan": 99
+  },
+  "ishowspeed-scream": {
+   "seconds": 13.28,
+   "bytes": 139216,
+   "kbps": 84,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -3.1,
+   "louderThan": 99
+  },
+  "its-over-9000": {
+   "seconds": 2.8,
+   "bytes": 21648,
+   "kbps": 62,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -1,
+   "meanDb": -20.2,
+   "louderThan": 41
+  },
+  "jet2-holiday": {
+   "seconds": 11.05,
+   "bytes": 164307,
+   "kbps": 119,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -12.1,
+   "meanDb": -25.8,
+   "louderThan": 18
+  },
+  "jhin-laugh": {
+   "seconds": 4.55,
+   "bytes": 39222,
+   "kbps": 69,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": 0,
+   "meanDb": -15.2,
+   "louderThan": 70
+  },
+  "john-cena": {
+   "seconds": 7.11,
+   "bytes": 99660,
+   "kbps": 112,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -10.3,
+   "louderThan": 87
+  },
+  "joke-drums": {
+   "seconds": 2.74,
+   "bytes": 22042,
+   "kbps": 64,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1,
+   "meanDb": -25.6,
+   "louderThan": 18
+  },
+  "jontron-what": {
+   "seconds": 3.16,
+   "bytes": 24343,
+   "kbps": 62,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.1,
+   "meanDb": -19.4,
+   "louderThan": 48
+  },
+  "juicy-fart": {
+   "seconds": 7.16,
+   "bytes": 57922,
+   "kbps": 65,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": 0,
+   "meanDb": -8.8,
+   "louderThan": 91
+  },
+  "kaboom": {
+   "seconds": 11.4,
+   "bytes": 180450,
+   "kbps": 127,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.2,
+   "meanDb": -13.7,
+   "louderThan": 78
+  },
+  "keyboard-typing": {
+   "seconds": 10.06,
+   "bytes": 146198,
+   "kbps": 116,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.7,
+   "meanDb": -33.7,
+   "louderThan": 3
+  },
+  "keypad-dial": {
+   "seconds": 0.96,
+   "bytes": 5745,
+   "kbps": 48,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -18.9,
+   "meanDb": -24.2,
+   "louderThan": 23
+  },
+  "kids-cheering": {
+   "seconds": 4.1,
+   "bytes": 71901,
+   "kbps": 140,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.5,
+   "meanDb": -17.5,
+   "louderThan": 59
+  },
+  "kirby-falling": {
+   "seconds": 1.49,
+   "bytes": 15789,
+   "kbps": 85,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.7,
+   "meanDb": -10.9,
+   "louderThan": 85
+  },
+  "kissing-sound": {
+   "seconds": 1.81,
+   "bytes": 13413,
+   "kbps": 59,
+   "hz": 48000,
+   "channels": 1,
+   "peakDb": -0.3,
+   "meanDb": -29.8,
+   "louderThan": 8
+  },
+  "kool-aid-man": {
+   "seconds": 2.17,
+   "bytes": 24604,
+   "kbps": 91,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -8.7,
+   "meanDb": -19.6,
+   "louderThan": 46
+  },
+  "laser-zap": {
+   "seconds": 0.29,
+   "bytes": 3590,
+   "kbps": 101,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -17.9,
+   "meanDb": -22.1,
+   "louderThan": 31
+  },
+  "laughing-dog": {
+   "seconds": 9.85,
+   "bytes": 87500,
+   "kbps": 71,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.4,
+   "meanDb": -22.4,
+   "louderThan": 30
+  },
+  "law-and-order-dun-dun": {
+   "seconds": 1.31,
+   "bytes": 12769,
+   "kbps": 78,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.1,
+   "meanDb": -10.5,
+   "louderThan": 86
+  },
+  "leeroy-jenkins": {
+   "seconds": 4.05,
+   "bytes": 38600,
+   "kbps": 76,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -9.6,
+   "meanDb": -16.9,
+   "louderThan": 62
+  },
+  "let-him-cook": {
+   "seconds": 4.41,
+   "bytes": 65993,
+   "kbps": 120,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -8.1,
+   "louderThan": 93
+  },
+  "let-one-rip": {
+   "seconds": 40.57,
+   "bytes": 395747,
+   "kbps": 78,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.2,
+   "meanDb": -14.2,
+   "louderThan": 75
+  },
+  "level-end-geometry-dash": {
+   "seconds": 4.36,
+   "bytes": 33739,
+   "kbps": 62,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -1.9,
+   "meanDb": -19.5,
+   "louderThan": 47
+  },
+  "lie-detector": {
+   "seconds": 1.08,
+   "bytes": 9789,
+   "kbps": 73,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -18.1,
+   "meanDb": -27.7,
+   "louderThan": 11
+  },
+  "life-is-roblox": {
+   "seconds": 2.68,
+   "bytes": 33143,
+   "kbps": 99,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -14.9,
+   "louderThan": 72
+  },
+  "light-yagami-laugh-death-note": {
+   "seconds": 36.97,
+   "bytes": 390952,
+   "kbps": 85,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10.3,
+   "meanDb": -29.7,
+   "louderThan": 8
+  },
+  "light-yagami-laugh": {
+   "seconds": 36.97,
+   "bytes": 390952,
+   "kbps": 85,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10.3,
+   "meanDb": -29.7,
+   "louderThan": 8
+  },
+  "lightsaber": {
+   "seconds": 2.77,
+   "bytes": 12984,
+   "kbps": 38,
+   "hz": 22050,
+   "channels": 1,
+   "peakDb": -2.4,
+   "meanDb": -19.9,
+   "louderThan": 44
+  },
+  "limbo-geometry-dash": {
+   "seconds": 17.21,
+   "bytes": 148235,
+   "kbps": 69,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -9.2,
+   "meanDb": -17.1,
+   "louderThan": 61
+  },
+  "lobotomy": {
+   "seconds": 10.25,
+   "bytes": 120237,
+   "kbps": 94,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -10.4,
+   "louderThan": 86
+  },
+  "long-brain-fart": {
+   "seconds": 11.85,
+   "bytes": 111918,
+   "kbps": 76,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -7.3,
+   "louderThan": 95
+  },
+  "loud-fart": {
+   "seconds": 0.52,
+   "bytes": 8939,
+   "kbps": 137,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.5,
+   "meanDb": -15.4,
+   "louderThan": 69
+  },
+  "loud-wind": {
+   "seconds": 9.43,
+   "bytes": 76430,
+   "kbps": 65,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -15.3,
+   "meanDb": -30.9,
+   "louderThan": 7
+  },
+  "love-island-text": {
+   "seconds": 1.07,
+   "bytes": 11976,
+   "kbps": 90,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -8.3,
+   "meanDb": -30.5,
+   "louderThan": 7
+  },
+  "low-taper-fade": {
+   "seconds": 15.95,
+   "bytes": 218443,
+   "kbps": 110,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -7.5,
+   "meanDb": -24.6,
+   "louderThan": 21
+  },
+  "mac-quack": {
+   "seconds": 1.15,
+   "bytes": 6750,
+   "kbps": 47,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.4,
+   "meanDb": -20.6,
+   "louderThan": 39
+  },
+  "major-explosion": {
+   "seconds": 3.86,
+   "bytes": 63212,
+   "kbps": 131,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -6,
+   "louderThan": 96
+  },
+  "mario-boh-boh": {
+   "seconds": 0.77,
+   "bytes": 12135,
+   "kbps": 127,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -7.2,
+   "meanDb": -21.8,
+   "louderThan": 33
+  },
+  "mario-coin": {
+   "seconds": 2.01,
+   "bytes": 14454,
+   "kbps": 57,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.4,
+   "meanDb": -18.1,
+   "louderThan": 55
+  },
+  "mario-jump": {
+   "seconds": 0.86,
+   "bytes": 8634,
+   "kbps": 80,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -8.8,
+   "louderThan": 91
+  },
+  "mario-pipe": {
+   "seconds": 0.96,
+   "bytes": 14589,
+   "kbps": 122,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -5.4,
+   "louderThan": 96
+  },
+  "mbappe-special": {
+   "seconds": 6.22,
+   "bytes": 63787,
+   "kbps": 82,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -1.9,
+   "meanDb": -20,
+   "louderThan": 43
+  },
+  "mcdonalds-beep": {
+   "seconds": 15.07,
+   "bytes": 119912,
+   "kbps": 64,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10,
+   "meanDb": -27.8,
+   "louderThan": 11
+  },
+  "mcdonalds-jingle": {
+   "seconds": 4.15,
+   "bytes": 33749,
+   "kbps": 65,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -11.6,
+   "meanDb": -30.5,
+   "louderThan": 7
+  },
+  "meow": {
+   "seconds": 1.88,
+   "bytes": 17304,
+   "kbps": 74,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -4.6,
+   "meanDb": -19.8,
+   "louderThan": 44
+  },
+  "message-pop": {
+   "seconds": 0.5,
+   "bytes": 3090,
+   "kbps": 49,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -4.5,
+   "meanDb": -17,
+   "louderThan": 61
+  },
+  "messenger-notification": {
+   "seconds": 1.6,
+   "bytes": 17456,
+   "kbps": 87,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.4,
+   "meanDb": -19,
+   "louderThan": 50
+  },
+  "metal-banging": {
+   "seconds": 40.06,
+   "bytes": 371658,
+   "kbps": 74,
+   "hz": 24000,
+   "channels": 2,
+   "peakDb": -0.9,
+   "meanDb": -18.8,
+   "louderThan": 50
+  },
+  "metal-pipe-falling": {
+   "seconds": 3.17,
+   "bytes": 34428,
+   "kbps": 87,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3,
+   "meanDb": -18.4,
+   "louderThan": 53
+  },
+  "mgs-alert": {
+   "seconds": 1.57,
+   "bytes": 11414,
+   "kbps": 58,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.6,
+   "meanDb": -21.2,
+   "louderThan": 37
+  },
+  "michael-dont-leave-me": {
+   "seconds": 8.43,
+   "bytes": 91632,
+   "kbps": 87,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.2,
+   "meanDb": -11.1,
+   "louderThan": 85
+  },
+  "microwave-noises": {
+   "seconds": 17.58,
+   "bytes": 209594,
+   "kbps": 95,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -21.7,
+   "louderThan": 35
+  },
+  "minecraft-bow": {
+   "seconds": 0.48,
+   "bytes": 3986,
+   "kbps": 67,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -0.5,
+   "meanDb": -21.9,
+   "louderThan": 32
+  },
+  "minecraft-cat": {
+   "seconds": 1.18,
+   "bytes": 8682,
+   "kbps": 59,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -11.6,
+   "meanDb": -28.9,
+   "louderThan": 10
+  },
+  "minecraft-click": {
+   "seconds": 0.84,
+   "bytes": 5602,
+   "kbps": 54,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -12.8,
+   "meanDb": -43.7,
+   "louderThan": 0
+  },
+  "minecraft-creeper-explosion": {
+   "seconds": 4.05,
+   "bytes": 46421,
+   "kbps": 92,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -19.3,
+   "louderThan": 48
+  },
+  "minecraft-creeper": {
+   "seconds": 4.05,
+   "bytes": 46421,
+   "kbps": 92,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -19.3,
+   "louderThan": 48
+  },
+  "minecraft-damage": {
+   "seconds": 1.07,
+   "bytes": 7899,
+   "kbps": 59,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1,
+   "meanDb": -27.2,
+   "louderThan": 13
+  },
+  "minecraft-drinking": {
+   "seconds": 1.85,
+   "bytes": 18935,
+   "kbps": 82,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -13.6,
+   "meanDb": -31.2,
+   "louderThan": 6
+  },
+  "minecraft-eating": {
+   "seconds": 1.68,
+   "bytes": 19869,
+   "kbps": 95,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -5.2,
+   "meanDb": -26,
+   "louderThan": 17
+  },
+  "minecraft-enderman": {
+   "seconds": 1,
+   "bytes": 8386,
+   "kbps": 67,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -0.5,
+   "meanDb": -16.4,
+   "louderThan": 66
+  },
+  "minecraft-firework": {
+   "seconds": 2.39,
+   "bytes": 17014,
+   "kbps": 57,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10.4,
+   "meanDb": -35.1,
+   "louderThan": 2
+  },
+  "minecraft-ghast": {
+   "seconds": 1.13,
+   "bytes": 10364,
+   "kbps": 73,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -1.3,
+   "meanDb": -15,
+   "louderThan": 71
+  },
+  "minecraft-horse-death": {
+   "seconds": 1.57,
+   "bytes": 15914,
+   "kbps": 81,
+   "hz": 48000,
+   "channels": 1,
+   "peakDb": -0.7,
+   "meanDb": -14.3,
+   "louderThan": 75
+  },
+  "minecraft-levelup": {
+   "seconds": 3.75,
+   "bytes": 28160,
+   "kbps": 60,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -0.5,
+   "meanDb": -20.9,
+   "louderThan": 39
+  },
+  "minecraft-nether-portal": {
+   "seconds": 9.53,
+   "bytes": 123360,
+   "kbps": 104,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.8,
+   "meanDb": -17.6,
+   "louderThan": 58
+  },
+  "minecraft-pig": {
+   "seconds": 1.97,
+   "bytes": 18034,
+   "kbps": 73,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.3,
+   "meanDb": -24.3,
+   "louderThan": 23
+  },
+  "minecraft-potion": {
+   "seconds": 3.32,
+   "bytes": 27464,
+   "kbps": 66,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -19,
+   "meanDb": -39.2,
+   "louderThan": 1
+  },
+  "minecraft-skeleton": {
+   "seconds": 1.04,
+   "bytes": 7210,
+   "kbps": 55,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -26.4,
+   "meanDb": -45.3,
+   "louderThan": 0
+  },
+  "minecraft-spider": {
+   "seconds": 0.35,
+   "bytes": 4042,
+   "kbps": 91,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -7.3,
+   "meanDb": -23,
+   "louderThan": 27
+  },
+  "minecraft-tnt": {
+   "seconds": 2.53,
+   "bytes": 19045,
+   "kbps": 60,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -0.1,
+   "meanDb": -13.4,
+   "louderThan": 78
+  },
+  "minecraft-villager": {
+   "seconds": 1.33,
+   "bytes": 13599,
+   "kbps": 82,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -20.3,
+   "meanDb": -37.5,
+   "louderThan": 1
+  },
+  "minecraft-xp": {
+   "seconds": 0.75,
+   "bytes": 4922,
+   "kbps": 53,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -1.7,
+   "meanDb": -24.5,
+   "louderThan": 22
+  },
+  "minecraft-zombie": {
+   "seconds": 2.12,
+   "bytes": 16338,
+   "kbps": 62,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -8.4,
+   "meanDb": -23.9,
+   "louderThan": 24
+  },
+  "missing-ping-lol": {
+   "seconds": 0.98,
+   "bytes": 15230,
+   "kbps": 124,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -20.6,
+   "louderThan": 39
+  },
+  "mj-hee-hee": {
+   "seconds": 1.42,
+   "bytes": 16797,
+   "kbps": 94,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -8.4,
+   "meanDb": -23.7,
+   "louderThan": 24
+  },
+  "mlg-airhorn": {
+   "seconds": 2.97,
+   "bytes": 34342,
+   "kbps": 93,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.9,
+   "meanDb": -14.7,
+   "louderThan": 73
+  },
+  "mobile-notification": {
+   "seconds": 1.79,
+   "bytes": 12557,
+   "kbps": 56,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.3,
+   "meanDb": -14.2,
+   "louderThan": 75
+  },
+  "mosquito-tone": {
+   "seconds": 2,
+   "bytes": 8757,
+   "kbps": 35,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -21.9,
+   "meanDb": -27.2,
+   "louderThan": 13
+  },
+  "mouse-click": {
+   "seconds": 3.07,
+   "bytes": 15124,
+   "kbps": 39,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -4,
+   "meanDb": -39.2,
+   "louderThan": 1
+  },
+  "mrbeast-rizz": {
+   "seconds": 13.46,
+   "bytes": 165210,
+   "kbps": 98,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -12.2,
+   "meanDb": -26.8,
+   "louderThan": 14
+  },
+  "msn-message": {
+   "seconds": 0.97,
+   "bytes": 9306,
+   "kbps": 77,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -7.3,
+   "meanDb": -23.3,
+   "louderThan": 25
+  },
+  "murder-mystery-shot": {
+   "seconds": 2.4,
+   "bytes": 31637,
+   "kbps": 105,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.7,
+   "meanDb": -22,
+   "louderThan": 32
+  },
+  "my-leg": {
+   "seconds": 1.04,
+   "bytes": 12660,
+   "kbps": 97,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -13.9,
+   "meanDb": -29.7,
+   "louderThan": 8
+  },
+  "my-name-is-jeff": {
+   "seconds": 1.4,
+   "bytes": 11734,
+   "kbps": 67,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -0.9,
+   "meanDb": -17.7,
+   "louderThan": 57
+  },
+  "nerd-emoji": {
+   "seconds": 3.01,
+   "bytes": 35623,
+   "kbps": 95,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -7.7,
+   "meanDb": -16.2,
+   "louderThan": 66
+  },
+  "netflix-tudum": {
+   "seconds": 4.06,
+   "bytes": 37030,
+   "kbps": 73,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -4.4,
+   "meanDb": -26.1,
+   "louderThan": 16
+  },
+  "nether-portal": {
+   "seconds": 9.53,
+   "bytes": 123360,
+   "kbps": 104,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.8,
+   "meanDb": -17.6,
+   "louderThan": 58
+  },
+  "neuron-activation": {
+   "seconds": 3.12,
+   "bytes": 29733,
+   "kbps": 76,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -2.8,
+   "louderThan": 99
+  },
+  "new-years-countdown": {
+   "seconds": 15.32,
+   "bytes": 245482,
+   "kbps": 128,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -2.8,
+   "meanDb": -19.5,
+   "louderThan": 47
+  },
+  "nfl-chime": {
+   "seconds": 5.26,
+   "bytes": 75755,
+   "kbps": 115,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10.1,
+   "meanDb": -28.4,
+   "louderThan": 10
+  },
+  "nice-shot-wii": {
+   "seconds": 1.03,
+   "bytes": 54544,
+   "kbps": 422,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5.1,
+   "meanDb": -18.7,
+   "louderThan": 51
+  },
+  "nice-throw-wii": {
+   "seconds": 2.52,
+   "bytes": 19451,
+   "kbps": 62,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.8,
+   "meanDb": -16.2,
+   "louderThan": 66
+  },
+  "nice": {
+   "seconds": 2.42,
+   "bytes": 18983,
+   "kbps": 63,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.6,
+   "meanDb": -32.4,
+   "louderThan": 4
+  },
+  "niffty-laugh": {
+   "seconds": 1.93,
+   "bytes": 31876,
+   "kbps": 132,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -14.9,
+   "meanDb": -31.4,
+   "louderThan": 5
+  },
+  "nifty-laugh-hazbin-hotel": {
+   "seconds": 1.93,
+   "bytes": 31876,
+   "kbps": 132,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -14.9,
+   "meanDb": -31.4,
+   "louderThan": 5
+  },
+  "nine-plus-ten": {
+   "seconds": 6.22,
+   "bytes": 51569,
+   "kbps": 66,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -0.4,
+   "meanDb": -19.6,
+   "louderThan": 46
+  },
+  "nintendo-switch-click": {
+   "seconds": 0.83,
+   "bytes": 8690,
+   "kbps": 84,
+   "hz": 32000,
+   "channels": 2,
+   "peakDb": -2.2,
+   "meanDb": -31.4,
+   "louderThan": 5
+  },
+  "no-no-wait": {
+   "seconds": 5.43,
+   "bytes": 65457,
+   "kbps": 96,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.7,
+   "meanDb": -16.2,
+   "louderThan": 66
+  },
+  "nokia-ringtone": {
+   "seconds": 12.09,
+   "bytes": 86176,
+   "kbps": 57,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -2.1,
+   "meanDb": -16.7,
+   "louderThan": 64
+  },
+  "noot-noot": {
+   "seconds": 1.1,
+   "bytes": 9435,
+   "kbps": 69,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -8.9,
+   "meanDb": -24.6,
+   "louderThan": 21
+  },
+  "nope-avi": {
+   "seconds": 0.37,
+   "bytes": 4081,
+   "kbps": 89,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -0.8,
+   "meanDb": -18.6,
+   "louderThan": 51
+  },
+  "nuh-uh": {
+   "seconds": 1.03,
+   "bytes": 15000,
+   "kbps": 116,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -8.3,
+   "meanDb": -14,
+   "louderThan": 76
+  },
+  "nut-button": {
+   "seconds": 0.43,
+   "bytes": 5855,
+   "kbps": 108,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10.3,
+   "meanDb": -21.6,
+   "louderThan": 35
+  },
+  "oh-baby-a-triple": {
+   "seconds": 4.94,
+   "bytes": 62888,
+   "kbps": 102,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.4,
+   "meanDb": -14.8,
+   "louderThan": 72
+  },
+  "oh-hell-nah": {
+   "seconds": 10.8,
+   "bytes": 105448,
+   "kbps": 78,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.1,
+   "meanDb": -16.6,
+   "louderThan": 64
+  },
+  "oh-my-god": {
+   "seconds": 1.64,
+   "bytes": 22757,
+   "kbps": 111,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.7,
+   "meanDb": -9.4,
+   "louderThan": 90
+  },
+  "oh-no-anyway": {
+   "seconds": 1.74,
+   "bytes": 22512,
+   "kbps": 103,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -4.4,
+   "meanDb": -17.6,
+   "louderThan": 58
+  },
+  "oh-no-our-table": {
+   "seconds": 10.78,
+   "bytes": 86435,
+   "kbps": 64,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.1,
+   "meanDb": -13.9,
+   "louderThan": 77
+  },
+  "oh-wowie-wawa": {
+   "seconds": 2.14,
+   "bytes": 24243,
+   "kbps": 91,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -6,
+   "meanDb": -21,
+   "louderThan": 38
+  },
+  "ohio-goofy-ahh": {
+   "seconds": 15.28,
+   "bytes": 121607,
+   "kbps": 64,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -15,
+   "louderThan": 71
+  },
+  "oi-oi-oi": {
+   "seconds": 10.07,
+   "bytes": 162431,
+   "kbps": 129,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -4,
+   "meanDb": -18.9,
+   "louderThan": 50
+  },
+  "okay-lets-go": {
+   "seconds": 7.92,
+   "bytes": 542292,
+   "kbps": 548,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -12.7,
+   "meanDb": -31.2,
+   "louderThan": 6
+  },
+  "one-eternity-later": {
+   "seconds": 2.22,
+   "bytes": 21003,
+   "kbps": 76,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -6.6,
+   "meanDb": -27.5,
+   "louderThan": 12
+  },
+  "ora-ora-ora": {
+   "seconds": 16.09,
+   "bytes": 156955,
+   "kbps": 78,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -14.1,
+   "meanDb": -21.8,
+   "louderThan": 33
+  },
+  "pac-man-death": {
+   "seconds": 2.07,
+   "bytes": 15514,
+   "kbps": 60,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.9,
+   "meanDb": -11,
+   "louderThan": 85
+  },
+  "pac-man": {
+   "seconds": 11.75,
+   "bytes": 93492,
+   "kbps": 64,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.4,
+   "meanDb": -15.2,
+   "louderThan": 70
+  },
+  "pacer-test": {
+   "seconds": 8.35,
+   "bytes": 115917,
+   "kbps": 111,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -11.7,
+   "louderThan": 83
+  },
+  "pentakill": {
+   "seconds": 1.7,
+   "bytes": 27192,
+   "kbps": 128,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.3,
+   "meanDb": -11.8,
+   "louderThan": 83
+  },
+  "perfect-fart": {
+   "seconds": 0.34,
+   "bytes": 5704,
+   "kbps": 136,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.4,
+   "meanDb": -13.7,
+   "louderThan": 78
+  },
+  "pew": {
+   "seconds": 0.42,
+   "bytes": 6920,
+   "kbps": 132,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -1.3,
+   "meanDb": -13,
+   "louderThan": 80
+  },
+  "phasmophobia-heartbeat": {
+   "seconds": 6.9,
+   "bytes": 33307,
+   "kbps": 39,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.8,
+   "meanDb": -16.9,
+   "louderThan": 62
+  },
+  "phone-vibrate": {
+   "seconds": 1.65,
+   "bytes": 8527,
+   "kbps": 41,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -0.8,
+   "meanDb": -7.6,
+   "louderThan": 94
+  },
+  "pigeon-scream": {
+   "seconds": 5.69,
+   "bytes": 82170,
+   "kbps": 116,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -1.3,
+   "meanDb": -17.4,
+   "louderThan": 60
+  },
+  "pikachu-confused": {
+   "seconds": 1.36,
+   "bytes": 11129,
+   "kbps": 65,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.2,
+   "meanDb": -17,
+   "louderThan": 61
+  },
+  "pistol-shot": {
+   "seconds": 2.31,
+   "bytes": 33549,
+   "kbps": 116,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -14.7,
+   "louderThan": 73
+  },
+  "playstation-startup": {
+   "seconds": 17.3,
+   "bytes": 226928,
+   "kbps": 105,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3,
+   "meanDb": -15.7,
+   "louderThan": 68
+  },
+  "pluh": {
+   "seconds": 1.68,
+   "bytes": 20224,
+   "kbps": 96,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -15.1,
+   "meanDb": -27.4,
+   "louderThan": 13
+  },
+  "police-siren": {
+   "seconds": 13.62,
+   "bytes": 116723,
+   "kbps": 69,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.1,
+   "meanDb": -8.8,
+   "louderThan": 91
+  },
+  "pop": {
+   "seconds": 0.29,
+   "bytes": 3776,
+   "kbps": 105,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -5,
+   "meanDb": -21,
+   "louderThan": 38
+  },
+  "power-up": {
+   "seconds": 0.66,
+   "bytes": 4001,
+   "kbps": 48,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -17.3,
+   "meanDb": -21.8,
+   "louderThan": 33
+  },
+  "premium-fart": {
+   "seconds": 2.36,
+   "bytes": 245994,
+   "kbps": 835,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.9,
+   "meanDb": -23.4,
+   "louderThan": 25
+  },
+  "price-is-right-fail": {
+   "seconds": 5.07,
+   "bytes": 24960,
+   "kbps": 39,
+   "hz": 22050,
+   "channels": 2,
+   "peakDb": -0.5,
+   "meanDb": -12.3,
+   "louderThan": 82
+  },
+  "proud-fart": {
+   "seconds": 1.39,
+   "bytes": 15567,
+   "kbps": 89,
+   "hz": 48000,
+   "channels": 1,
+   "peakDb": -0.8,
+   "meanDb": -13.9,
+   "louderThan": 77
+  },
+  "prowler": {
+   "seconds": 3.6,
+   "bytes": 49636,
+   "kbps": 110,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.1,
+   "meanDb": -13.6,
+   "louderThan": 78
+  },
+  "ps4-startup": {
+   "seconds": 8.04,
+   "bytes": 105742,
+   "kbps": 105,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -2.9,
+   "meanDb": -18.7,
+   "louderThan": 51
+  },
+  "pufferfish": {
+   "seconds": 4.36,
+   "bytes": 45739,
+   "kbps": 84,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.7,
+   "meanDb": -23,
+   "louderThan": 27
+  },
+  "pump-shotgun": {
+   "seconds": 3.5,
+   "bytes": 45463,
+   "kbps": 104,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -8.8,
+   "louderThan": 91
+  },
+  "punch": {
+   "seconds": 1.53,
+   "bytes": 10838,
+   "kbps": 57,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -13.2,
+   "louderThan": 79
+  },
+  "push-the-button": {
+   "seconds": 4.21,
+   "bytes": 59289,
+   "kbps": 113,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.6,
+   "meanDb": -18.4,
+   "louderThan": 53
+  },
+  "quandale-dingle-farted": {
+   "seconds": 9.87,
+   "bytes": 99203,
+   "kbps": 80,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.3,
+   "meanDb": -18.2,
+   "louderThan": 54
+  },
+  "quandale-dingle": {
+   "seconds": 29.98,
+   "bytes": 378357,
+   "kbps": 101,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -9.9,
+   "louderThan": 88
+  },
+  "quaso": {
+   "seconds": 20.8,
+   "bytes": 93581,
+   "kbps": 36,
+   "hz": 22050,
+   "channels": 1,
+   "peakDb": 0,
+   "meanDb": -11.8,
+   "louderThan": 83
+  },
+  "r2d2": {
+   "seconds": 29.93,
+   "bytes": 237920,
+   "kbps": 64,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10.3,
+   "meanDb": -24.6,
+   "louderThan": 21
+  },
+  "rahh": {
+   "seconds": 3.18,
+   "bytes": 35221,
+   "kbps": 89,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -4.8,
+   "meanDb": -22.6,
+   "louderThan": 29
+  },
+  "rain": {
+   "seconds": 11.9,
+   "bytes": 81177,
+   "kbps": 55,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -16.3,
+   "meanDb": -35.3,
+   "louderThan": 2
+  },
+  "rammus-ok": {
+   "seconds": 0.95,
+   "bytes": 10766,
+   "kbps": 90,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -3.9,
+   "meanDb": -21.5,
+   "louderThan": 36
+  },
+  "rawr": {
+   "seconds": 1.93,
+   "bytes": 29191,
+   "kbps": 121,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.3,
+   "meanDb": -16.5,
+   "louderThan": 65
+  },
+  "record-scratch": {
+   "seconds": 6.45,
+   "bytes": 43886,
+   "kbps": 54,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -16.3,
+   "louderThan": 66
+  },
+  "rehehehe": {
+   "seconds": 1.33,
+   "bytes": 12398,
+   "kbps": 74,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -4.9,
+   "meanDb": -19.5,
+   "louderThan": 47
+  },
+  "rick-ross-huh": {
+   "seconds": 1.03,
+   "bytes": 13089,
+   "kbps": 101,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -2.6,
+   "meanDb": -24,
+   "louderThan": 23
+  },
+  "rimshot": {
+   "seconds": 2.74,
+   "bytes": 22042,
+   "kbps": 64,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1,
+   "meanDb": -25.6,
+   "louderThan": 18
+  },
+  "ring-doorbell": {
+   "seconds": 5.18,
+   "bytes": 85231,
+   "kbps": 132,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -4,
+   "louderThan": 98
+  },
+  "rip-my-granny": {
+   "seconds": 8.45,
+   "bytes": 128510,
+   "kbps": 122,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -3,
+   "louderThan": 99
+  },
+  "rizz-sound": {
+   "seconds": 1.93,
+   "bytes": 14451,
+   "kbps": 60,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.9,
+   "meanDb": -14.8,
+   "louderThan": 72
+  },
+  "roblox-bye": {
+   "seconds": 1.25,
+   "bytes": 10569,
+   "kbps": 67,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.6,
+   "meanDb": -20.1,
+   "louderThan": 42
+  },
+  "roblox-cry": {
+   "seconds": 1.67,
+   "bytes": 14727,
+   "kbps": 71,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -13.2,
+   "meanDb": -33.4,
+   "louderThan": 3
+  },
+  "roblox-doors-ambush": {
+   "seconds": 20,
+   "bytes": 270421,
+   "kbps": 108,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -11.1,
+   "louderThan": 85
+  },
+  "roblox-doors-giggle": {
+   "seconds": 13.99,
+   "bytes": 236592,
+   "kbps": 135,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -1.1,
+   "meanDb": -15.4,
+   "louderThan": 69
+  },
+  "roblox-doors-open-door": {
+   "seconds": 1.1,
+   "bytes": 14427,
+   "kbps": 105,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -5.2,
+   "meanDb": -27.3,
+   "louderThan": 13
+  },
+  "roblox-doors-rush": {
+   "seconds": 9.84,
+   "bytes": 153118,
+   "kbps": 124,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -2.4,
+   "meanDb": -14,
+   "louderThan": 76
+  },
+  "roblox-explosion": {
+   "seconds": 1.67,
+   "bytes": 13399,
+   "kbps": 64,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.4,
+   "meanDb": -14.3,
+   "louderThan": 75
+  },
+  "roblox-gravity-coil": {
+   "seconds": 3.71,
+   "bytes": 36223,
+   "kbps": 78,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5.4,
+   "meanDb": -24.4,
+   "louderThan": 22
+  },
+  "roblox-hi": {
+   "seconds": 0.48,
+   "bytes": 5805,
+   "kbps": 97,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -12.2,
+   "meanDb": -30.8,
+   "louderThan": 7
+  },
+  "roblox-og-sounds": {
+   "seconds": 7.38,
+   "bytes": 93488,
+   "kbps": 101,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -13.8,
+   "louderThan": 77
+  },
+  "roblox-oof": {
+   "seconds": 1,
+   "bytes": 5767,
+   "kbps": 46,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10.4,
+   "meanDb": -24.1,
+   "louderThan": 23
+  },
+  "ronaldo-suiii": {
+   "seconds": 1.46,
+   "bytes": 18358,
+   "kbps": 100,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -4.5,
+   "louderThan": 98
+  },
+  "rubber-duck": {
+   "seconds": 0.95,
+   "bytes": 10096,
+   "kbps": 85,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -4.7,
+   "meanDb": -22.4,
+   "louderThan": 30
+  },
+  "run-meme": {
+   "seconds": 10.27,
+   "bytes": 159161,
+   "kbps": 124,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -10.4,
+   "louderThan": 86
+  },
+  "run": {
+   "seconds": 8.23,
+   "bytes": 131091,
+   "kbps": 127,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -9,
+   "louderThan": 91
+  },
+  "russian-minecraft-kid": {
+   "seconds": 1.7,
+   "bytes": 21852,
+   "kbps": 103,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -1.7,
+   "meanDb": -11.7,
+   "louderThan": 83
+  },
+  "rwarr-angel-dust-hazbin-hotel": {
+   "seconds": 1.21,
+   "bytes": 20373,
+   "kbps": 135,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -4.8,
+   "meanDb": -24.1,
+   "louderThan": 23
+  },
+  "sad-hamster": {
+   "seconds": 18.96,
+   "bytes": 251109,
+   "kbps": 106,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -1.8,
+   "meanDb": -13,
+   "louderThan": 80
+  },
+  "sad-trombone": {
+   "seconds": 2.3,
+   "bytes": 10475,
+   "kbps": 36,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -16.2,
+   "meanDb": -20,
+   "louderThan": 43
+  },
+  "sad-violin": {
+   "seconds": 4.55,
+   "bytes": 61476,
+   "kbps": 108,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -14.4,
+   "louderThan": 74
+  },
+  "samsung-notification": {
+   "seconds": 1.8,
+   "bytes": 22277,
+   "kbps": 99,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.2,
+   "meanDb": -13.2,
+   "louderThan": 79
+  },
+  "school-bell": {
+   "seconds": 5.25,
+   "bytes": 56048,
+   "kbps": 85,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -6.7,
+   "meanDb": -19.8,
+   "louderThan": 44
+  },
+  "screaming-chicken": {
+   "seconds": 7.8,
+   "bytes": 82688,
+   "kbps": 85,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -12.4,
+   "meanDb": -26.1,
+   "louderThan": 16
+  },
+  "screaming-goat": {
+   "seconds": 3.06,
+   "bytes": 35432,
+   "kbps": 93,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.7,
+   "meanDb": -17.7,
+   "louderThan": 57
+  },
+  "screaming-marmot": {
+   "seconds": 8.1,
+   "bytes": 95290,
+   "kbps": 94,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.8,
+   "meanDb": -19.7,
+   "louderThan": 45
+  },
+  "sheesh": {
+   "seconds": 9.64,
+   "bytes": 82552,
+   "kbps": 69,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10.2,
+   "meanDb": -21.8,
+   "louderThan": 33
+  },
+  "shield-potion": {
+   "seconds": 9.46,
+   "bytes": 104536,
+   "kbps": 88,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.8,
+   "meanDb": -24.3,
+   "louderThan": 23
+  },
+  "shooting-stars": {
+   "seconds": 10.58,
+   "bytes": 106500,
+   "kbps": 81,
+   "hz": 48000,
+   "channels": 1,
+   "peakDb": 0,
+   "meanDb": -9.6,
+   "louderThan": 89
+  },
+  "short-fart": {
+   "seconds": 0.29,
+   "bytes": 5367,
+   "kbps": 149,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -11.6,
+   "louderThan": 84
+  },
+  "shotgun-reload": {
+   "seconds": 1.02,
+   "bytes": 12067,
+   "kbps": 95,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -3.7,
+   "meanDb": -25.5,
+   "louderThan": 19
+  },
+  "shots-fired": {
+   "seconds": 2.66,
+   "bytes": 23391,
+   "kbps": 70,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.3,
+   "meanDb": -20.1,
+   "louderThan": 42
+  },
+  "shut-down-league-of-legends": {
+   "seconds": 2.21,
+   "bytes": 27802,
+   "kbps": 101,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.6,
+   "meanDb": -15.7,
+   "louderThan": 68
+  },
+  "shut-up": {
+   "seconds": 1.1,
+   "bytes": 16158,
+   "kbps": 117,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -8.9,
+   "louderThan": 91
+  },
+  "side-eye": {
+   "seconds": 2.87,
+   "bytes": 25597,
+   "kbps": 71,
+   "hz": 48000,
+   "channels": 1,
+   "peakDb": -4.4,
+   "meanDb": -18.9,
+   "louderThan": 50
+  },
+  "sigma-boy": {
+   "seconds": 6.93,
+   "bytes": 113113,
+   "kbps": 131,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -8.3,
+   "louderThan": 93
+  },
+  "sike": {
+   "seconds": 2.66,
+   "bytes": 21905,
+   "kbps": 66,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -3.9,
+   "meanDb": -18.6,
+   "louderThan": 51
+  },
+  "siren-head": {
+   "seconds": 18.18,
+   "bytes": 196372,
+   "kbps": 86,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.8,
+   "meanDb": -16.7,
+   "louderThan": 64
+  },
+  "siren-wail": {
+   "seconds": 2.5,
+   "bytes": 10889,
+   "kbps": 35,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -14.7,
+   "meanDb": -18.5,
+   "louderThan": 53
+  },
+  "sitcom-laugh": {
+   "seconds": 7.37,
+   "bytes": 77490,
+   "kbps": 84,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -18.6,
+   "louderThan": 51
+  },
+  "six-seven": {
+   "seconds": 3.89,
+   "bytes": 41303,
+   "kbps": 85,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -7.8,
+   "louderThan": 94
+  },
+  "skibidi-toilet": {
+   "seconds": 11.45,
+   "bytes": 139114,
+   "kbps": 97,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -9.5,
+   "louderThan": 90
+  },
+  "skype-ringtone": {
+   "seconds": 7.34,
+   "bytes": 86082,
+   "kbps": 94,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.9,
+   "meanDb": -14.5,
+   "louderThan": 74
+  },
+  "slap": {
+   "seconds": 0.31,
+   "bytes": 4113,
+   "kbps": 105,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -10.9,
+   "louderThan": 85
+  },
+  "slow-fahhh": {
+   "seconds": 2.94,
+   "bytes": 45903,
+   "kbps": 125,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -5.7,
+   "meanDb": -15,
+   "louderThan": 71
+  },
+  "small-crowd-applause": {
+   "seconds": 10.31,
+   "bytes": 143378,
+   "kbps": 111,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -20.6,
+   "louderThan": 39
+  },
+  "smoke-detector-beep": {
+   "seconds": 1.06,
+   "bytes": 9776,
+   "kbps": 74,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.2,
+   "meanDb": -20,
+   "louderThan": 43
+  },
+  "snapchat-notification": {
+   "seconds": 3.01,
+   "bytes": 14114,
+   "kbps": 37,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -2.2,
+   "meanDb": -28.2,
+   "louderThan": 10
+  },
+  "sneaky-snitch": {
+   "seconds": 33.23,
+   "bytes": 460530,
+   "kbps": 111,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.8,
+   "meanDb": -18.3,
+   "louderThan": 53
+  },
+  "sniper-shot": {
+   "seconds": 2.91,
+   "bytes": 36546,
+   "kbps": 100,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -18.6,
+   "louderThan": 51
+  },
+  "snoring": {
+   "seconds": 9.98,
+   "bytes": 80898,
+   "kbps": 65,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -7.4,
+   "meanDb": -20,
+   "louderThan": 43
+  },
+  "so-funny-digital-circus": {
+   "seconds": 5.62,
+   "bytes": 63083,
+   "kbps": 90,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.4,
+   "meanDb": -18.6,
+   "louderThan": 51
+  },
+  "so-funny-the-amazing-digital-circus": {
+   "seconds": 5.62,
+   "bytes": 63083,
+   "kbps": 90,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.4,
+   "meanDb": -18.6,
+   "louderThan": 51
+  },
+  "sonic-exe-laugh": {
+   "seconds": 2.21,
+   "bytes": 103470,
+   "kbps": 375,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -7.4,
+   "meanDb": -21,
+   "louderThan": 38
+  },
+  "sonic-exe-scream": {
+   "seconds": 5.66,
+   "bytes": 61070,
+   "kbps": 86,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -9.6,
+   "louderThan": 89
+  },
+  "sonic-ring": {
+   "seconds": 0.86,
+   "bytes": 9149,
+   "kbps": 85,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -14.5,
+   "louderThan": 74
+  },
+  "spaghet": {
+   "seconds": 5.36,
+   "bytes": 36791,
+   "kbps": 55,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -16.8,
+   "meanDb": -31.6,
+   "louderThan": 5
+  },
+  "sparkle": {
+   "seconds": 7.06,
+   "bytes": 46314,
+   "kbps": 52,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5.6,
+   "meanDb": -32,
+   "louderThan": 5
+  },
+  "spongebob-2000-years-later": {
+   "seconds": 3.55,
+   "bytes": 39963,
+   "kbps": 90,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1,
+   "meanDb": -25.1,
+   "louderThan": 20
+  },
+  "spongebob-disappointed": {
+   "seconds": 3.97,
+   "bytes": 52459,
+   "kbps": 106,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.9,
+   "meanDb": -20.4,
+   "louderThan": 40
+  },
+  "spongebob-fail": {
+   "seconds": 3.38,
+   "bytes": 48878,
+   "kbps": 116,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.1,
+   "meanDb": -14.7,
+   "louderThan": 73
+  },
+  "spongebob-fog-horn": {
+   "seconds": 2.3,
+   "bytes": 20740,
+   "kbps": 72,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.3,
+   "meanDb": -12,
+   "louderThan": 83
+  },
+  "spongebob-hi-how-are-ya": {
+   "seconds": 1.72,
+   "bytes": 26281,
+   "kbps": 122,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10.1,
+   "meanDb": -27.9,
+   "louderThan": 11
+  },
+  "spongebob-imagination": {
+   "seconds": 4.13,
+   "bytes": 51341,
+   "kbps": 100,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -8.4,
+   "meanDb": -23.9,
+   "louderThan": 24
+  },
+  "spongebob-laugh": {
+   "seconds": 5.92,
+   "bytes": 138713,
+   "kbps": 187,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -7.7,
+   "meanDb": -26.1,
+   "louderThan": 16
+  },
+  "spongebob-levitating": {
+   "seconds": 11.73,
+   "bytes": 103198,
+   "kbps": 70,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.4,
+   "meanDb": -7.6,
+   "louderThan": 94
+  },
+  "squid-game-doll": {
+   "seconds": 5.68,
+   "bytes": 50620,
+   "kbps": 71,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -14.6,
+   "meanDb": -31.3,
+   "louderThan": 6
+  },
+  "squid-game-green-light": {
+   "seconds": 1.79,
+   "bytes": 27362,
+   "kbps": 123,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -7.7,
+   "meanDb": -22.7,
+   "louderThan": 29
+  },
+  "squid-game-s2": {
+   "seconds": 8.99,
+   "bytes": 146117,
+   "kbps": 130,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10.7,
+   "meanDb": -27,
+   "louderThan": 14
+  },
+  "squidward-crying": {
+   "seconds": 5.36,
+   "bytes": 51373,
+   "kbps": 77,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -7.5,
+   "louderThan": 95
+  },
+  "squidward-walk": {
+   "seconds": 3.5,
+   "bytes": 29499,
+   "kbps": 67,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -17.8,
+   "meanDb": -39.2,
+   "louderThan": 1
+  },
+  "star-platinum-ora-ora-ora": {
+   "seconds": 16.09,
+   "bytes": 156955,
+   "kbps": 78,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -14.1,
+   "meanDb": -21.8,
+   "louderThan": 33
+  },
+  "starcraft-notification": {
+   "seconds": 0.18,
+   "bytes": 1912,
+   "kbps": 85,
+   "hz": 22050,
+   "channels": 1,
+   "peakDb": -8,
+   "meanDb": -16.2,
+   "louderThan": 66
+  },
+  "static-burst": {
+   "seconds": 0.5,
+   "bytes": 4917,
+   "kbps": 79,
+   "hz": 48000,
+   "channels": 1,
+   "peakDb": 0,
+   "meanDb": -13.9,
+   "louderThan": 77
+  },
+  "subway-surfers": {
+   "seconds": 11.82,
+   "bytes": 196187,
+   "kbps": 133,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.2,
+   "meanDb": -12.7,
+   "louderThan": 81
+  },
+  "success-chime": {
+   "seconds": 1.2,
+   "bytes": 6368,
+   "kbps": 42,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -1.8,
+   "meanDb": -14.4,
+   "louderThan": 74
+  },
+  "sukuna-domain-expansion": {
+   "seconds": 12.3,
+   "bytes": 185094,
+   "kbps": 120,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -3.3,
+   "meanDb": -23.2,
+   "louderThan": 26
+  },
+  "super-mario-pipe": {
+   "seconds": 0.96,
+   "bytes": 14589,
+   "kbps": 122,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -5.4,
+   "louderThan": 96
+  },
+  "super-saiyan": {
+   "seconds": 9.43,
+   "bytes": 72889,
+   "kbps": 62,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.3,
+   "meanDb": -12.7,
+   "louderThan": 81
+  },
+  "sus-clapping": {
+   "seconds": 17.28,
+   "bytes": 183213,
+   "kbps": 85,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -2.1,
+   "meanDb": -27.3,
+   "louderThan": 13
+  },
+  "swoosh": {
+   "seconds": 0.5,
+   "bytes": 3947,
+   "kbps": 64,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -14.1,
+   "meanDb": -26,
+   "louderThan": 17
+  },
+  "sybau": {
+   "seconds": 17.24,
+   "bytes": 264946,
+   "kbps": 123,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -8.9,
+   "louderThan": 91
+  },
+  "ta-da": {
+   "seconds": 2.07,
+   "bytes": 14636,
+   "kbps": 57,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10.3,
+   "meanDb": -27.6,
+   "louderThan": 11
+  },
+  "taco-bell-bong": {
+   "seconds": 1.86,
+   "bytes": 24755,
+   "kbps": 107,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.2,
+   "meanDb": -16.9,
+   "louderThan": 62
+  },
+  "take-the-l": {
+   "seconds": 13,
+   "bytes": 171827,
+   "kbps": 106,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -16.2,
+   "louderThan": 66
+  },
+  "talking-ben-no": {
+   "seconds": 1.25,
+   "bytes": 6430,
+   "kbps": 41,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -11.5,
+   "meanDb": -26.9,
+   "louderThan": 14
+  },
+  "taser": {
+   "seconds": 3.74,
+   "bytes": 46485,
+   "kbps": 99,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -18.3,
+   "louderThan": 53
+  },
+  "teemolaugh": {
+   "seconds": 1.27,
+   "bytes": 15088,
+   "kbps": 95,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -3,
+   "meanDb": -20.2,
+   "louderThan": 41
+  },
+  "tf2-critical-hit": {
+   "seconds": 1.36,
+   "bytes": 10859,
+   "kbps": 64,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.6,
+   "meanDb": -19.8,
+   "louderThan": 44
+  },
+  "tf2-frying-pan": {
+   "seconds": 0.6,
+   "bytes": 10199,
+   "kbps": 135,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -5.4,
+   "louderThan": 96
+  },
+  "tf2-nom-nom-nom": {
+   "seconds": 3.06,
+   "bytes": 25203,
+   "kbps": 66,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.6,
+   "meanDb": -18.1,
+   "louderThan": 55
+  },
+  "tf2-notification": {
+   "seconds": 3.19,
+   "bytes": 25969,
+   "kbps": 65,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.9,
+   "meanDb": -20.2,
+   "louderThan": 41
+  },
+  "tf2-scout-scream": {
+   "seconds": 4.34,
+   "bytes": 42535,
+   "kbps": 78,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.2,
+   "meanDb": -15.4,
+   "louderThan": 69
+  },
+  "thats-too-easy": {
+   "seconds": 5.34,
+   "bytes": 54122,
+   "kbps": 81,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -9.9,
+   "louderThan": 88
+  },
+  "the-rock-eyebrow": {
+   "seconds": 3.71,
+   "bytes": 29583,
+   "kbps": 64,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.1,
+   "meanDb": -12.8,
+   "louderThan": 80
+  },
+  "think-fast-chucklenuts": {
+   "seconds": 6.32,
+   "bytes": 90069,
+   "kbps": 114,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -4.8,
+   "louderThan": 98
+  },
+  "this-guy-stinks": {
+   "seconds": 4.05,
+   "bytes": 36627,
+   "kbps": 72,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -9.7,
+   "meanDb": -28.2,
+   "louderThan": 10
+  },
+  "this-is-sparta": {
+   "seconds": 6.16,
+   "bytes": 88099,
+   "kbps": 114,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -5.1,
+   "meanDb": -20.1,
+   "louderThan": 42
+  },
+  "thunder": {
+   "seconds": 7.13,
+   "bytes": 89755,
+   "kbps": 101,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -15.6,
+   "louderThan": 69
+  },
+  "tick-tock": {
+   "seconds": 2,
+   "bytes": 10063,
+   "kbps": 40,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -1.8,
+   "meanDb": -22.7,
+   "louderThan": 29
+  },
+  "tiki-tiki": {
+   "seconds": 30,
+   "bytes": 448962,
+   "kbps": 120,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -9.9,
+   "louderThan": 88
+  },
+  "tiktok-notification": {
+   "seconds": 0.98,
+   "bytes": 8727,
+   "kbps": 72,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.8,
+   "meanDb": -14,
+   "louderThan": 76
+  },
+  "to-be-continued": {
+   "seconds": 10.92,
+   "bytes": 175502,
+   "kbps": 129,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -2.8,
+   "meanDb": -20.9,
+   "louderThan": 39
+  },
+  "tom-scream": {
+   "seconds": 2.44,
+   "bytes": 31771,
+   "kbps": 104,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -8.2,
+   "meanDb": -17.8,
+   "louderThan": 56
+  },
+  "tornado-warning": {
+   "seconds": 44.57,
+   "bytes": 579740,
+   "kbps": 104,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -12.7,
+   "louderThan": 81
+  },
+  "tralalero-tralala": {
+   "seconds": 14.22,
+   "bytes": 190425,
+   "kbps": 107,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -8.3,
+   "louderThan": 93
+  },
+  "triggered": {
+   "seconds": 1.25,
+   "bytes": 41468,
+   "kbps": 265,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -0.3,
+   "louderThan": 100
+  },
+  "trippi-troppi": {
+   "seconds": 11.29,
+   "bytes": 118458,
+   "kbps": 84,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -1.2,
+   "meanDb": -17.6,
+   "louderThan": 58
+  },
+  "truck-horn-loud": {
+   "seconds": 7.26,
+   "bytes": 63788,
+   "kbps": 70,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -1.9,
+   "louderThan": 100
+  },
+  "tuna": {
+   "seconds": 19.84,
+   "bytes": 167021,
+   "kbps": 67,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -2.6,
+   "meanDb": -13.4,
+   "louderThan": 78
+  },
+  "tung-tung-tung-sahur": {
+   "seconds": 6.01,
+   "bytes": 39327,
+   "kbps": 52,
+   "hz": 22050,
+   "channels": 1,
+   "peakDb": 0,
+   "meanDb": -11.3,
+   "louderThan": 84
+  },
+  "turkey-gobble": {
+   "seconds": 1.69,
+   "bytes": 14322,
+   "kbps": 68,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -6.9,
+   "meanDb": -23.2,
+   "louderThan": 26
+  },
+  "tv-static": {
+   "seconds": 5.65,
+   "bytes": 90570,
+   "kbps": 128,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5,
+   "meanDb": -18.3,
+   "louderThan": 53
+  },
+  "twitch-alert": {
+   "seconds": 11.31,
+   "bytes": 139318,
+   "kbps": 99,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -7.9,
+   "meanDb": -22.3,
+   "louderThan": 30
+  },
+  "udin-din-din-dun": {
+   "seconds": 15.37,
+   "bytes": 173953,
+   "kbps": 91,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -7.5,
+   "meanDb": -22.9,
+   "louderThan": 28
+  },
+  "under-the-water": {
+   "seconds": 6.27,
+   "bytes": 49988,
+   "kbps": 64,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.3,
+   "meanDb": -19.4,
+   "louderThan": 48
+  },
+  "undertaker-bell": {
+   "seconds": 4.21,
+   "bytes": 49963,
+   "kbps": 95,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5.1,
+   "meanDb": -19.7,
+   "louderThan": 45
+  },
+  "undertale-boom": {
+   "seconds": 2.97,
+   "bytes": 37169,
+   "kbps": 100,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.7,
+   "meanDb": -20.8,
+   "louderThan": 39
+  },
+  "uwu": {
+   "seconds": 0.91,
+   "bytes": 8096,
+   "kbps": 71,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -13.8,
+   "meanDb": -32.5,
+   "louderThan": 4
+  },
+  "vader-no": {
+   "seconds": 5.3,
+   "bytes": 22667,
+   "kbps": 34,
+   "hz": 22050,
+   "channels": 1,
+   "peakDb": -0.2,
+   "meanDb": -8.2,
+   "louderThan": 93
+  },
+  "valorant-ace": {
+   "seconds": 5.62,
+   "bytes": 67884,
+   "kbps": 97,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -6.9,
+   "meanDb": -26.1,
+   "louderThan": 16
+  },
+  "valorant-clutch": {
+   "seconds": 1.22,
+   "bytes": 15482,
+   "kbps": 101,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -10.3,
+   "meanDb": -25.5,
+   "louderThan": 19
+  },
+  "valorant-defuse": {
+   "seconds": 1.04,
+   "bytes": 12631,
+   "kbps": 97,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -24.6,
+   "meanDb": -37.7,
+   "louderThan": 1
+  },
+  "valorant-spike-plant": {
+   "seconds": 1.74,
+   "bytes": 14375,
+   "kbps": 66,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -32,
+   "meanDb": -45,
+   "louderThan": 0
+  },
+  "valorant-teleporter": {
+   "seconds": 1.54,
+   "bytes": 22563,
+   "kbps": 117,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -4,
+   "meanDb": -23.7,
+   "louderThan": 24
+  },
+  "vecna-clock": {
+   "seconds": 19.78,
+   "bytes": 297496,
+   "kbps": 120,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -16.8,
+   "louderThan": 63
+  },
+  "verity-greeting": {
+   "seconds": 7.64,
+   "bytes": 82748,
+   "kbps": 87,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -4.5,
+   "meanDb": -23.3,
+   "louderThan": 25
+  },
+  "verity-no": {
+   "seconds": 0.46,
+   "bytes": 6966,
+   "kbps": 120,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -6.4,
+   "meanDb": -22.5,
+   "louderThan": 30
+  },
+  "verity-something-is-coming": {
+   "seconds": 2.6,
+   "bytes": 25947,
+   "kbps": 80,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10.9,
+   "meanDb": -29.9,
+   "louderThan": 8
+  },
+  "vine-boom": {
+   "seconds": 3.13,
+   "bytes": 23939,
+   "kbps": 61,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -11.7,
+   "louderThan": 83
+  },
+  "waterphone": {
+   "seconds": 2.87,
+   "bytes": 25599,
+   "kbps": 71,
+   "hz": 48000,
+   "channels": 1,
+   "peakDb": -4.4,
+   "meanDb": -18.9,
+   "louderThan": 50
+  },
+  "wazzup": {
+   "seconds": 4.69,
+   "bytes": 49051,
+   "kbps": 84,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -9.3,
+   "meanDb": -24.7,
+   "louderThan": 21
+  },
+  "we-bring-the-boom": {
+   "seconds": 45.01,
+   "bytes": 738334,
+   "kbps": 131,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -9.5,
+   "louderThan": 90
+  },
+  "we-do-not-care": {
+   "seconds": 2.1,
+   "bytes": 15831,
+   "kbps": 60,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -12.5,
+   "meanDb": -27.7,
+   "louderThan": 11
+  },
+  "well-be-right-back": {
+   "seconds": 4.49,
+   "bytes": 66708,
+   "kbps": 119,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -14.6,
+   "louderThan": 74
+  },
+  "wet-fart": {
+   "seconds": 1.68,
+   "bytes": 17066,
+   "kbps": 81,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.5,
+   "meanDb": -19.8,
+   "louderThan": 44
+  },
+  "whale-talking": {
+   "seconds": 9.08,
+   "bytes": 97530,
+   "kbps": 86,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -8.7,
+   "meanDb": -21.1,
+   "louderThan": 37
+  },
+  "what-da-dog-doin": {
+   "seconds": 1.23,
+   "bytes": 11730,
+   "kbps": 76,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.2,
+   "meanDb": -15.8,
+   "louderThan": 68
+  },
+  "what-do-you-mean": {
+   "seconds": 2.65,
+   "bytes": 18601,
+   "kbps": 56,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -7.5,
+   "meanDb": -27.7,
+   "louderThan": 11
+  },
+  "whatsapp-notification": {
+   "seconds": 1.86,
+   "bytes": 21617,
+   "kbps": 93,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -10.9,
+   "meanDb": -26.1,
+   "louderThan": 16
+  },
+  "when-the-imposter-is-sus": {
+   "seconds": 14.02,
+   "bytes": 135313,
+   "kbps": 77,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -11,
+   "meanDb": -22.1,
+   "louderThan": 31
+  },
+  "where-are-you-going": {
+   "seconds": 1.24,
+   "bytes": 13296,
+   "kbps": 86,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.8,
+   "meanDb": -16.5,
+   "louderThan": 65
+  },
+  "wheres-kinger-digital-circus": {
+   "seconds": 12.46,
+   "bytes": 159634,
+   "kbps": 103,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -15,
+   "meanDb": -32.2,
+   "louderThan": 4
+  },
+  "wheres-kinger": {
+   "seconds": 12.46,
+   "bytes": 159634,
+   "kbps": 103,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -15,
+   "meanDb": -32.2,
+   "louderThan": 4
+  },
+  "whip-crack": {
+   "seconds": 1.91,
+   "bytes": 14988,
+   "kbps": 63,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.8,
+   "meanDb": -23.9,
+   "louderThan": 24
+  },
+  "who-are-you": {
+   "seconds": 6.87,
+   "bytes": 62350,
+   "kbps": 73,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.3,
+   "meanDb": -20.4,
+   "louderThan": 40
+  },
+  "why-are-you-running": {
+   "seconds": 6.61,
+   "bytes": 84925,
+   "kbps": 103,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.2,
+   "meanDb": -14.3,
+   "louderThan": 75
+  },
+  "wide-putin": {
+   "seconds": 7.37,
+   "bytes": 128693,
+   "kbps": 140,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -7.6,
+   "louderThan": 94
+  },
+  "wii-click": {
+   "seconds": 0.57,
+   "bytes": 6462,
+   "kbps": 90,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.2,
+   "meanDb": -24.8,
+   "louderThan": 21
+  },
+  "wii-sports-aww": {
+   "seconds": 1.8,
+   "bytes": 14960,
+   "kbps": 66,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -0.7,
+   "meanDb": -16.8,
+   "louderThan": 63
+  },
+  "wilhelm-scream": {
+   "seconds": 1.01,
+   "bytes": 7695,
+   "kbps": 61,
+   "hz": 22050,
+   "channels": 2,
+   "peakDb": -0.7,
+   "meanDb": -12.1,
+   "louderThan": 82
+  },
+  "windows-10-notification": {
+   "seconds": 3.3,
+   "bytes": 21360,
+   "kbps": 52,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -14,
+   "meanDb": -31.2,
+   "louderThan": 6
+  },
+  "windows-11-error": {
+   "seconds": 5.22,
+   "bytes": 28629,
+   "kbps": 44,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -6.1,
+   "meanDb": -24.4,
+   "louderThan": 22
+  },
+  "windows-11-notification": {
+   "seconds": 1.69,
+   "bytes": 8332,
+   "kbps": 39,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -24.7,
+   "meanDb": -40.6,
+   "louderThan": 1
+  },
+  "windows-7-startup": {
+   "seconds": 4.71,
+   "bytes": 82438,
+   "kbps": 140,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -15.8,
+   "meanDb": -33.1,
+   "louderThan": 4
+  },
+  "windows-95-startup": {
+   "seconds": 6.71,
+   "bytes": 51493,
+   "kbps": 61,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.9,
+   "meanDb": -19.6,
+   "louderThan": 46
+  },
+  "windows-xp-error": {
+   "seconds": 0.99,
+   "bytes": 6547,
+   "kbps": 53,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -0.6,
+   "meanDb": -13.4,
+   "louderThan": 78
+  },
+  "windows-xp-shutdown": {
+   "seconds": 3.24,
+   "bytes": 41472,
+   "kbps": 102,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -5.6,
+   "meanDb": -21.6,
+   "louderThan": 35
+  },
+  "windows-xp-startup": {
+   "seconds": 4.88,
+   "bytes": 56772,
+   "kbps": 93,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -5.4,
+   "meanDb": -21.4,
+   "louderThan": 36
+  },
+  "wombo-combo": {
+   "seconds": 40.57,
+   "bytes": 438460,
+   "kbps": 86,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -7,
+   "louderThan": 95
+  },
+  "womp-womp": {
+   "seconds": 3.68,
+   "bytes": 24906,
+   "kbps": 54,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3.1,
+   "meanDb": -16.9,
+   "louderThan": 62
+  },
+  "wow": {
+   "seconds": 3.38,
+   "bytes": 45082,
+   "kbps": 107,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3,
+   "meanDb": -19.9,
+   "louderThan": 44
+  },
+  "wrong-answer-buzzer": {
+   "seconds": 0.8,
+   "bytes": 4077,
+   "kbps": 41,
+   "hz": 44100,
+   "channels": 1,
+   "peakDb": -11.8,
+   "meanDb": -15.9,
+   "louderThan": 67
+  },
+  "wtf-is-a-kilometer": {
+   "seconds": 5.02,
+   "bytes": 73581,
+   "kbps": 117,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -9.1,
+   "meanDb": -23.3,
+   "louderThan": 25
+  },
+  "wwe-ring-bell": {
+   "seconds": 1.15,
+   "bytes": 16306,
+   "kbps": 114,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -2.4,
+   "meanDb": -18.6,
+   "louderThan": 51
+  },
+  "x-files-theme": {
+   "seconds": 6.97,
+   "bytes": 63375,
+   "kbps": 73,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.2,
+   "meanDb": -16.8,
+   "louderThan": 63
+  },
+  "xbox-360-startup": {
+   "seconds": 9.13,
+   "bytes": 106963,
+   "kbps": 94,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.1,
+   "meanDb": -11.5,
+   "louderThan": 84
+  },
+  "yeet": {
+   "seconds": 2.53,
+   "bytes": 21116,
+   "kbps": 67,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": 0,
+   "meanDb": -9.2,
+   "louderThan": 91
+  },
+  "yippee": {
+   "seconds": 0.98,
+   "bytes": 10074,
+   "kbps": 82,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -7.6,
+   "meanDb": -20.3,
+   "louderThan": 41
+  },
+  "yo-phone-linging": {
+   "seconds": 16.01,
+   "bytes": 141621,
+   "kbps": 71,
+   "hz": 48000,
+   "channels": 1,
+   "peakDb": -2,
+   "meanDb": -16.1,
+   "louderThan": 67
+  },
+  "you-know-what-that-means": {
+   "seconds": 1.56,
+   "bytes": 14085,
+   "kbps": 72,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.3,
+   "meanDb": -10.9,
+   "louderThan": 85
+  },
+  "you-need-to-leave": {
+   "seconds": 4.11,
+   "bytes": 62203,
+   "kbps": 121,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -1.6,
+   "meanDb": -20.5,
+   "louderThan": 40
+  },
+  "you-parasite-digital-circus": {
+   "seconds": 1.9,
+   "bytes": 29144,
+   "kbps": 123,
+   "hz": 48000,
+   "channels": 2,
+   "peakDb": -0.5,
+   "meanDb": -16.1,
+   "louderThan": 67
+  },
+  "youre-not-that-guy": {
+   "seconds": 2.98,
+   "bytes": 31633,
+   "kbps": 85,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -0.8,
+   "meanDb": -15.2,
+   "louderThan": 70
+  },
+  "youve-got-mail-aol": {
+   "seconds": 0.9,
+   "bytes": 3420,
+   "kbps": 30,
+   "hz": 11025,
+   "channels": 1,
+   "peakDb": -1.3,
+   "meanDb": -15.8,
+   "louderThan": 68
+  },
+  "youve-got-mail": {
+   "seconds": 0.9,
+   "bytes": 3420,
+   "kbps": 30,
+   "hz": 11025,
+   "channels": 1,
+   "peakDb": -1.3,
+   "meanDb": -15.8,
+   "louderThan": 68
+  },
+  "zombie-roar": {
+   "seconds": 3.81,
+   "bytes": 154682,
+   "kbps": 325,
+   "hz": 44100,
+   "channels": 2,
+   "peakDb": -3,
+   "meanDb": -20.9,
+   "louderThan": 39
+  }
+ }
+}

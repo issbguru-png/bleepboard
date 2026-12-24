@@ -27,11 +27,11 @@ export const DOWNLOADS_FLOOR = 19;
 /** Measured downloads for a clip, or undefined when it is below the floor. */
 export const downloadsFor = (slug: string): number | undefined => DOWNLOADS[slug];
 
-/** A human date for the measurement window, e.g. "25 August to 23 December 2026". */
+/** The measurement window, phrased to follow "between": "25 August and 23 December 2026". */
 export function downloadWindow(): string {
   const fmt = (d: string, withYear = false) =>
     new Date(`${d}T00:00:00Z`).toLocaleDateString('en-GB', {
       day: 'numeric', month: 'long', ...(withYear ? { year: 'numeric' } : {}),
     });
-  return `${fmt(DOWNLOADS_FROM)} to ${fmt(DOWNLOADS_TO, true)}`;
+  return `${fmt(DOWNLOADS_FROM)} and ${fmt(DOWNLOADS_TO, true)}`;
 }
