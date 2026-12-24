@@ -16,5 +16,6 @@
   "featured": false,
   "plays": 0,
   "contributor": "aaron",
-  "sourceNote": "from drumbit i made it"
+  "sourceNote": "from drumbit i made it",
+  "downloadable": false
 }
