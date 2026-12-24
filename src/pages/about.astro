@@ -72,10 +72,12 @@ const posts = await getCollection('blog');
       <h3>What That Means in Practice</h3>
       <ul class="why-list">
         <li>
-          <b>Every sound has a write-up, written by a person.</b> Not a templated sentence with
-          the title swapped in. The site's own content schema enforces a minimum length on those
-          descriptions, so a sound with a thin or empty write-up fails the build rather than
-          quietly shipping. It is a deliberately annoying rule and we have kept it.
+          <b>Every sound has a write-up, and none of it is templated.</b> Not a stock sentence
+          with the title swapped in. Some were drafted with an AI assistant and all of them are
+          read and edited before they ship, which is the part that decides whether a page is
+          worth reading. The site's own content schema enforces a minimum length, so a sound
+          with a thin or empty write-up fails the build rather than quietly shipping. It is a
+          deliberately annoying rule and we have kept it.
         </li>
         <li>
           <b>{categories.length} curated soundboards, not one undifferentiated dump.</b> Sounds
