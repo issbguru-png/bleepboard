@@ -11,6 +11,7 @@ export const GET: APIRoute = async () => {
     '/es/',
     '/new/',
     '/trending/',
+    '/most-downloaded/',
     '/categories/',
     '/unblocked-soundboard/',
     '/blog/',
