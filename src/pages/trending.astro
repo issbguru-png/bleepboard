@@ -5,12 +5,24 @@ import SoundButton from '../components/SoundButton.astro';
 import StatIcon from '../components/StatIcon.astro';
 import { SITE, soundPath } from '../lib/site';
 import { breadcrumbs, itemList } from '../lib/schema';
+import { downloadsFor, downloadWindow } from '../lib/downloads';
 
-const sounds = (await getCollection('sounds')).sort(
-  (a, b) => b.data.plays - a.data.plays
-);
+/* The top of this page is now ordered by measured downloads rather than the
+   editorial `plays` weight, because a real number exists and the page can
+   therefore claim one. Everything below the measured floor keeps the
+   editorial order, and the copy says which is which: the page used to assert
+   "sorted by plays" while its own lede said there was no play counter. */
+const all = await getCollection('sounds');
+const measured = all
+  .filter((s) => downloadsFor(s.id) !== undefined)
+  .sort((a, b) => downloadsFor(b.id)! - downloadsFor(a.id)!);
+const unmeasured = all
+  .filter((s) => downloadsFor(s.id) === undefined)
+  .sort((a, b) => b.data.plays - a.data.plays);
+const sounds = [...measured, ...unmeasured];
 const top = sounds.slice(0, 12);
 const rest = sounds.slice(12);
+const window = downloadWindow();
 
 // The list is the full ranked set this page renders, in render order.
 const schema = [
@@ -18,9 +30,8 @@ const schema = [
     ['Home', SITE.url + '/'],
     ['Trending', SITE.url + '/trending/'],
   ]),
-  // Ordered by the editorial `plays` weight, which is a curation signal rather
-  // than a measured play count — so the wording here claims popularity, not a
-  // statistic. See the note in src/content.config.ts.
+  // Ordered by measured downloads where a figure exists, then by the
+  // editorial weight for the tail. See src/lib/downloads.ts.
   itemList(
     'Trending sound buttons',
     sounds.map((s) => ({ name: s.data.title, url: SITE.url + soundPath(s.id) })),
@@ -40,8 +51,8 @@ const schema = [
     </div>
     <h1>Trending Sounds</h1>
     <p class="lede">
-      The sounds people come to this board for, ranked by how big each one is
-      right now. Our call, not a play counter.
+      Ranked by how many times each MP3 was actually downloaded, between {window}.
+      Real numbers from our own analytics, not a guess and not a play counter.
     </p>
     <ul class="stats stats--icon">
       <li><StatIcon name="ranked" /><span><b class="tnum">{sounds.length}</b> sounds ranked</span></li>
@@ -67,7 +78,14 @@ const schema = [
       <div class="section-head">
         <h2>The Rest of the Chart</h2>
       </div>
-      <p class="section-sub">Ranks 13–{sounds.length}, in the same order.</p>
+      <p class="section-sub">
+        Ranks 13–{measured.length} carry a measured download count, and
+        <a href="/most-downloaded/">the download data</a> shows the method and
+        the full top fifty. Below that,
+        {unmeasured.length} sounds had fewer than 19 recorded downloads in the window
+        and are ordered by hand instead, because a number that small says more about
+        sample size than about the sound.
+      </p>
       <div class="grid">
         {rest.map((s, i) => (
           <SoundButton slug={s.id} title={s.data.title} audio={s.data.audio} duration={s.data.duration} category={s.data.category} rank={i + 13} />

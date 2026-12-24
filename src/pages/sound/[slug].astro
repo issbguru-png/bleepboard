@@ -3,6 +3,8 @@ import { getCollection, getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import SoundButton from '../../components/SoundButton.astro';
 import EmbedPanel from '../../components/EmbedPanel.astro';
+import { statFor, fileSize, loudness, AUDIO_MEASURED } from '../../lib/audio-stats';
+import { downloadsFor, downloadWindow } from '../../lib/downloads';
 import {
   SITE,
   hubPath,
@@ -181,6 +183,19 @@ const schema = [
 // never ships a broken preview.
 const ogCard = OG_CARDS.has(sound.id) ? `/og/${sound.id}.png` : SITE.ogImage;
 
+
+/* Measured facts for this specific clip. Both are real numbers: the audio
+   stats were read off the file with ffprobe, the download count comes from
+   GA4. Neither is available to anyone copying this page, which is most of
+   why they are here. */
+const stat = statFor(sound.id);
+const loud = stat?.louderThan !== undefined ? loudness(stat.louderThan) : undefined;
+const dl = downloadsFor(sound.id);
+const dlWindow = downloadWindow();
+const measuredOn = new Date(`${AUDIO_MEASURED}T00:00:00Z`).toLocaleDateString('en-GB', {
+  day: 'numeric', month: 'long', year: 'numeric',
+});
+
 ---
 <Base
   title={title}
@@ -347,6 +362,31 @@ const ogCard = OG_CARDS.has(sound.id) ? `/og/${sound.id}.png` : SITE.ogImage;
     {d.origin && (
       <p class="origin-note"><b>Origin</b><span>{d.origin}</span></p>
     )}
+
+    {stat && (
+        <div class="measured">
+          <h3 class="section-mini">Measured</h3>
+          <dl>
+            <div><dt>Length</dt><dd class="tnum">{stat.seconds}s</dd></div>
+            <div><dt>File</dt><dd class="tnum">{fileSize(stat.bytes)} MP3, {stat.kbps} kbps</dd></div>
+            {loud && (
+              <div>
+                <dt>Loudness</dt>
+                <dd><span class="tnum">Louder than {loud.pct}%</span> of the board{loud.note ? `, ${loud.note}` : ''}</dd>
+              </div>
+            )}
+            {dl !== undefined && (
+              <div>
+                <dt>Downloads</dt>
+                <dd><span class="tnum">{dl.toLocaleString('en-GB')}</span> between {dlWindow}</dd>
+              </div>
+            )}
+          </dl>
+          <p class="measured-note">
+            Measured {measuredOn}. <a href="/most-downloaded/">Method</a>
+          </p>
+        </div>
+      )}
     {d.explainer && (
       <p><a href={d.explainer}>Read the full story behind this sound →</a></p>
     )}
@@ -526,4 +566,19 @@ const ogCard = OG_CARDS.has(sound.id) ? `/og/${sound.id}.png` : SITE.ogImage;
       to { opacity: 1; transform: none; }
     }
   }
+</style>
+
+<style>
+  /* The measured block. Deliberately quiet: it is reference data a visitor
+     checks, not a thing to look at, and it sits between the write-up and the
+     tags where it will not interrupt a read. */
+  .measured { margin: var(--s4) 0 0; }
+  .measured dl { margin: 0; display: grid; gap: var(--s1); }
+  .measured dl > div { display: flex; gap: var(--s2); align-items: baseline; flex-wrap: wrap; }
+  .measured dt {
+    flex: none; min-width: 6.5rem; color: var(--ink-3);
+    font-size: var(--step--1); font-weight: 650;
+  }
+  .measured dd { margin: 0; color: var(--ink-2); font-size: var(--step--1); }
+  .measured-note { margin: var(--s2) 0 0; color: var(--ink-3); font-size: var(--step--2); }
 </style>

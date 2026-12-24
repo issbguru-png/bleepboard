@@ -1,0 +1,170 @@
+---
+/**
+ * /most-downloaded/ - the download numbers, published.
+ *
+ * Every figure on this page is computed from data/downloads.json at build
+ * time. Nothing is typed by hand, so nothing drifts when the data is
+ * refreshed. If a number here looks wrong, the data is wrong, which is the
+ * property worth having.
+ *
+ * The groupings below (notifications, the fahhh family, farts) are matched on
+ * slug and tag, and each one prints the count of clips it matched, so a reader
+ * can see the size of the bucket rather than trusting the label.
+ */
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import StatIcon from '../components/StatIcon.astro';
+import { SITE, soundPath, pickTitle, buildDescription } from '../lib/site';
+import { breadcrumbs, itemList } from '../lib/schema';
+import {
+  downloadsFor, downloadWindow, DOWNLOADS_TOTAL, DOWNLOADS_FILES,
+  DOWNLOADS_FLOOR, DOWNLOADS_MEASURED,
+} from '../lib/downloads';
+
+const all = await getCollection('sounds');
+const ranked = all
+  .filter((s) => downloadsFor(s.id) !== undefined)
+  .sort((a, b) => downloadsFor(b.id)! - downloadsFor(a.id)!);
+
+const listed = ranked.reduce((n, s) => n + downloadsFor(s.id)!, 0);
+const top = ranked.slice(0, 50);
+const pct = (n: number) => ((n / DOWNLOADS_TOTAL) * 100).toFixed(1);
+
+/** Sum a group of clips matched by a predicate over slug and tags. */
+function group(label: string, match: (slug: string, tags: string[]) => boolean) {
+  const hits = ranked.filter((s) => match(s.id, s.data.tags ?? []));
+  const total = hits.reduce((n, s) => n + downloadsFor(s.id)!, 0);
+  return { label, clips: hits.length, total, top: hits[0] };
+}
+
+const groups = [
+  group('Notification and alert tones', (s) => /notification|alert|ringtone|alarm/.test(s)),
+  group('The "fahhh" family', (s) => /fahhh/.test(s)),
+  group('Fart sounds', (s, t) => /fart|let-one-rip/.test(s) || t.includes('fart')),
+  group('Gunfire and weapons', (s) => /gun|shot|sniper|pistol|shotgun|reload/.test(s)),
+  group('Minecraft audio', (s) => /minecraft|creeper|chicken-jockey/.test(s)),
+].sort((a, b) => b.total - a.total);
+
+const leader = ranked[0];
+const leaderN = downloadsFor(leader.id)!;
+const second = ranked[1];
+const secondN = downloadsFor(second.id)!;
+const top10 = ranked.slice(0, 10).reduce((n, s) => n + downloadsFor(s.id)!, 0);
+const window = downloadWindow();
+
+const title = pickTitle([
+  `Most Downloaded Sounds: ${DOWNLOADS_TOTAL.toLocaleString('en-GB')} Downloads Measured`,
+  'Most Downloaded Sounds on Bleepboard',
+  'Most Downloaded Sounds',
+]);
+const description = buildDescription([
+  `Which sound buttons people actually download, from ${DOWNLOADS_TOTAL.toLocaleString('en-GB')} recorded downloads across ${DOWNLOADS_FILES} files.`,
+  'Real analytics figures with the method stated, not a guess.',
+]);
+
+const schema = [
+  breadcrumbs([
+    ['Home', SITE.url + '/'],
+    ['Most Downloaded', SITE.url + '/most-downloaded/'],
+  ]),
+  itemList(
+    'Most downloaded sound buttons',
+    top.map((s) => ({ name: s.data.title, url: SITE.url + soundPath(s.id) })),
+    'Sound buttons ranked by measured MP3 downloads.'
+  ),
+];
+---
+<Base title={title} description={description} schema={schema}>
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a>
+    <span class="sep" aria-hidden="true">›</span>
+    <span class="here">Most Downloaded</span>
+  </nav>
+
+  <section class="page-head">
+    <div class="hero-mark"><StatIcon name="download" size={48} /></div>
+    <h1>Most Downloaded Sounds</h1>
+    <p class="lede">
+      Most soundboards will tell you what is popular. This is the measurement
+      behind the claim: {DOWNLOADS_TOTAL.toLocaleString('en-GB')} downloads
+      recorded across {DOWNLOADS_FILES} files, between {window}.
+    </p>
+  </section>
+
+  <section class="section prose">
+    <h2>How These Numbers Were Taken</h2>
+    <p>
+      Google Analytics records a <code>file_download</code> event each time
+      somebody clicks an MP3 link. That is what is counted here: clicks on a
+      download link, not completed transfers, and not plays. Nobody who blocks
+      analytics is counted, so every figure is a floor rather than a total.
+      The set was pulled on {DOWNLOADS_MEASURED}.
+    </p>
+    <p>
+      Clips with fewer than {DOWNLOADS_FLOOR} recorded downloads are left out.
+      There are enough of them that publishing the tail would look thorough
+      while saying almost nothing: at that size the number reflects how long a
+      page has existed more than how much anyone wanted the sound. What remains
+      is {ranked.length} clips carrying {listed.toLocaleString('en-GB')} downloads,
+      or {pct(listed)}% of everything recorded.
+    </p>
+    <p>
+      The site does not count plays and never has. The ordering on
+      <a href="/trending/">Trending</a> uses these same download figures where
+      they exist, and an editorial judgement below the floor, which that page
+      states.
+    </p>
+
+    <h2>What the Numbers Show</h2>
+    <p>
+      One clip dominates. <a href={soundPath(leader.id)}>{leader.data.title}</a>
+      was downloaded {leaderN.toLocaleString('en-GB')} times, {pct(leaderN)}% of
+      every download on the site and {(leaderN / secondN).toFixed(1)} times the
+      next one, <a href={soundPath(second.id)}>{second.data.title}</a> at {secondN}.
+      The ten most downloaded account for {pct(top10)}% between them, so the
+      long tail really is a tail.
+    </p>
+    <ul>
+      {groups.map((g) => (
+        <li>
+          <strong>{g.label}:</strong> {g.total.toLocaleString('en-GB')} downloads
+          across {g.clips} clips ({pct(g.total)}% of the total), led by{' '}
+          <a href={soundPath(g.top.id)}>{g.top.data.title}</a>.
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>The Fifty Most Downloaded</h2></div>
+    <ol class="dl-table">
+      {top.map((s, i) => (
+        <li>
+          <span class="dl-rank tnum">{i + 1}</span>
+          <a class="dl-name" href={soundPath(s.id)}>{s.data.title}</a>
+          <span class="dl-count tnum">{downloadsFor(s.id)!.toLocaleString('en-GB')}</span>
+        </li>
+      ))}
+    </ol>
+    <p class="section-sub">
+      Counted between {window}. Figures move whenever the data is refreshed, and the
+      date above changes with them.
+    </p>
+  </section>
+</Base>
+
+<style>
+  .dl-table { margin: 0; padding: 0; list-style: none; }
+  .dl-table li {
+    display: grid;
+    grid-template-columns: 2.5rem 1fr auto;
+    align-items: center;
+    gap: var(--s3);
+    padding: var(--s2) 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .dl-rank { color: var(--ink-3); font-size: var(--step--1); font-weight: 650; }
+  .dl-name { font-weight: 700; text-decoration: none; }
+  .dl-name:hover { color: var(--accent-text); text-decoration: underline; }
+  .dl-count { color: var(--ink-2); font-weight: 650; white-space: nowrap; }
+</style>
