@@ -5,7 +5,12 @@
  *   node scripts/review-submissions.mjs --list
  *   node scripts/review-submissions.mjs --pull            # from Cloudflare, after migration
  *   node scripts/review-submissions.mjs --accept <id> --slug <slug> --category <cat>
- *   node scripts/review-submissions.mjs --reject <id> --reason "..."
+ *   node scripts/review-submissions.mjs --reject <id> --reason "..." [--redact]
+ *
+ * --redact moves the title and origin note to the gitignored sidecar when the
+ * submitted text itself is what the refusal is about, such as a clip titled
+ * with somebody's name. The reviewed/ directory is tracked and the repository
+ * is public.
  *
  * This is the only path from a submission to the published site. /upload/ tells
  * visitors a person listens to every clip before it goes up, and this script is
@@ -58,12 +63,48 @@ const RED = '\x1b[31m', YEL = '\x1b[33m', GRN = '\x1b[32m', DIM = '\x1b[2m', OFF
  * .private.json name, and is gitignored. Nothing of evidential value is lost
  * and nothing identifying is published. */
 const PRIVATE_FIELDS = ['contact', 'ip', 'userAgent'];
-function split(sub) {
+
+/* The submitter's name is private on a REJECTION and public on an ACCEPTANCE.
+ *
+ * That asymmetry is the whole point. Somebody consents to their name being
+ * published when their clip is, and the contributor page is the reward for
+ * sending one in. Nobody consents to a public, permanent record saying their
+ * submission was refused and why.
+ *
+ * It is also not reliably a name. The field is free text labelled "Name to
+ * credit you as", and on 2026-11-21 a submitter filled it with their email
+ * address, which then went into a public commit because the split at the time
+ * only covered `contact`. A field that can contain anything has to be treated
+ * as if it does. */
+const PRIVATE_ON_REJECT = ['contributorName'];
+
+/* Fields that usually belong in the public record but sometimes cannot be.
+ *
+ * A submission's own title and origin note are evidence and normally stay.
+ * But a clip refused BECAUSE its text names or abuses somebody puts that text
+ * in the tracked record, and committing it republishes exactly what the
+ * refusal was for, permanently, in a public repository. Caught on 2026-12-24
+ * on a submission titled with two apparent real names: the earlier split
+ * covered contact, ip and user agent and never considered that the title
+ * itself carries personal information.
+ *
+ * Pass --redact on a rejection to move these to the private sidecar. Use it
+ * when the text is the problem, not merely when the clip is. */
+const REDACTABLE_FIELDS = ['title', 'sourceNote'];
+function split(sub, redact = false, rejecting = false) {
   const pub = { ...sub };
   const priv = {};
-  for (const f of PRIVATE_FIELDS) {
+  const fields = rejecting ? [...PRIVATE_FIELDS, ...PRIVATE_ON_REJECT] : PRIVATE_FIELDS;
+  for (const f of fields) {
     if (sub[f] !== undefined) priv[f] = sub[f];
     delete pub[f];
+  }
+  if (redact) {
+    for (const f of REDACTABLE_FIELDS) {
+      if (sub[f] !== undefined) priv[f] = sub[f];
+      pub[f] = '[withheld: the submitted text is the reason for refusal]';
+    }
+    pub.redacted = true;
   }
   delete pub.file;
   return { pub, priv };
@@ -254,7 +295,7 @@ function reject() {
     console.error(`${RED}No submission ${id} in the queue.${OFF}`);
     process.exit(1);
   }
-  const { pub, priv } = split(sub);
+  const { pub, priv } = split(sub, has('--redact'), true);
   writeReviewed(id, { ...pub, status: 'rejected', reason, reviewedAt: new Date().toISOString() }, priv);
   // The raw submission file still holds the identifiers, so it is removed
   // rather than parked in reviewed/ where it would be committed.
