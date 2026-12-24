@@ -67,7 +67,7 @@ const schema = [
       <div class="section-head">
         <h2>The Rest of the Chart</h2>
       </div>
-      <p class="section-sub">Ranks 13–{sounds.length}, still sorted by plays.</p>
+      <p class="section-sub">Ranks 13–{sounds.length}, in the same order.</p>
       <div class="grid">
         {rest.map((s, i) => (
           <SoundButton slug={s.id} title={s.data.title} audio={s.data.audio} duration={s.data.duration} category={s.data.category} rank={i + 13} />

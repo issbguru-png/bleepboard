@@ -7,35 +7,43 @@
  *
  * ── WHAT YOU NEED TO FILL IN ────────────────────────────────────────────────
  *   GA4_ID          Google Analytics 4 measurement ID, "G-XXXXXXXXXX"
+ *   ADSENSE_ID      AdSense publisher ID, "ca-pub-0000000000000000"
  *   MEDIAVINE_ID    Mediavine site ID (they give you this at launch)
+ *   PUBLISHER_DOMAIN Used in public/ads.txt — must match your AdSense account
  *
- * ── AdSense was removed on 2026-12-04 ───────────────────────────────────────
- * It had never been approved for this domain and, more to the point, it could
- * never have served: AdSlot.astro was the only thing that rendered an ad unit
- * and nothing ever imported it, so the catalogue carried zero ad slots. The
- * publisher script and Google Funding Choices were loading on every page and
- * doing nothing but cost a request. Both are gone, along with the ads.txt
- * entry and the component. Nothing about the removal is reversible by a flag,
- * which is deliberate: a dormant ad stack that silently does nothing is worse
- * than no ad stack.
+ * ── IMPORTANT: ADSENSE AND MEDIAVINE ARE NORMALLY MUTUALLY EXCLUSIVE ────────
+ * Mediavine is full-service ad management — it takes over the ad slots and
+ * generally requires exclusivity on the inventory it runs. Serving raw AdSense
+ * units alongside it usually breaches their terms. Pick one:
  *
- * ── EZOIC AND MEDIAVINE ARE MUTUALLY EXCLUSIVE ──────────────────────────────
- * Both are full-service and both take over the inventory. Pick one:
- *
- *   AD_NETWORK = 'ezoic'      → live since 2026-12-04, ships its own CMP
- *   AD_NETWORK = 'mediavine'  → full-service, ships its own CMP, but has a
- *                               traffic floor (Journey tier ~10k sessions/mo)
+ *   AD_NETWORK = 'adsense'    → self-managed, no traffic minimum, you own the CMP
+ *   AD_NETWORK = 'mediavine'  → full-service, higher RPM, ships its own CMP,
+ *                               but has a traffic floor (Journey tier ~10k
+ *                               sessions/mo, main programme far higher)
  *   AD_NETWORK = 'none'       → nothing loads
+ *
+ * Set both IDs if you like; only AD_NETWORK decides what actually runs.
+ *
+ * ── A ROUND TRIP WORTH KNOWING ABOUT ────────────────────────────────────────
+ * AdSense was removed on 2026-12-04 and Ezoic put in its place, then Ezoic was
+ * dropped and AdSense restored on 2026-12-24. The publisher ID below is
+ * bleepboard's own, the same one that was removed. It is NOT the ID on
+ * burnbanfinder.com (pub-9747420357629106), which is a different AdSense
+ * account that was approved on 2026-12-24. Do not swap one for the other
+ * without deciding deliberately: moving a site between AdSense accounts is an
+ * account-level decision with its own policy consequences.
  */
 
-export type AdNetwork = 'none' | 'ezoic' | 'mediavine';
+export type AdNetwork = 'none' | 'adsense' | 'mediavine';
 
 /** Which ad network is live. Change this one line to switch. */
-export const AD_NETWORK: AdNetwork = 'ezoic';
+export const AD_NETWORK: AdNetwork = 'adsense';
 
 /** Google Analytics 4. Empty string = not loaded. */
 export const GA4_ID = 'G-RE0Q1R4421';
 
+/** AdSense publisher ID. Empty string = not loaded. */
+export const ADSENSE_ID = 'ca-pub-9795227844443219';
 
 /** Mediavine site ID. Empty string = not loaded. */
 export const MEDIAVINE_ID = ''; // TODO: from your Mediavine dashboard
@@ -59,29 +67,18 @@ export const MEDIAVINE_ID = ''; // TODO: from your Mediavine dashboard
  *
  * Note for whoever flips it: Grow is Mediavine's free engagement product, not
  * the Mediavine ad network, so it does NOT trip the exclusivity note above.
- * AD_NETWORK can stay 'ezoic'.
+ * AD_NETWORK can stay 'adsense'.
  */
 export const GROW_SITE_ID = '';
 
 /**
- * Ezoic.
- *
- * bleepboard.com was added to the Ezoic account on 2026-12-04 and integrated
- * by JavaScript, which is the only option Ezoic now offers new sites. Nothing
- * here touches DNS, so the Dynadot MX records that make dmca@bleepboard.com
- * reachable are untouched.
- *
- * Ezoic serves its own consent platform (gatekeeperconsent.com), which is IAB
- * TCF certified. It is now the only CMP on the site: Google Funding Choices
- * was removed with the rest of the AdSense stack, which also settles the
- * problem of two consent tools asking the same EEA visitor twice and getting
- * two answers that disagree.
+ * Google Funding Choices / Privacy & Messaging is Google's own CMP. It is
+ * IAB TCF certified, free, and the practical choice if you run AdSense.
+ * You still have to create the message in the AdSense UI; this only loads it.
+ * Uses ADSENSE_ID, so no extra value needed — just switch it on.
  */
-export const EZOIC_LIVE = AD_NETWORK === 'ezoic';
+export const USE_GOOGLE_CMP = true;
 
-/** Ads.txt Manager account that serves this domain's authorised-seller list.
- *  From the Ezoic setup flow: srv.adstxtmanager.com/19390/bleepboard.com */
-export const EZOIC_ADSTXT_MANAGER_ID = '19390';
 
 /**
  * COPPA / child-directed treatment.
@@ -107,17 +104,14 @@ export const CHILD_DIRECTED = false;
 /** Derived flags — don't edit these. */
 export const ADS_LIVE = AD_NETWORK !== 'none';
 export const ANALYTICS_LIVE = GA4_ID !== '';
+export const ADSENSE_LIVE = AD_NETWORK === 'adsense' && ADSENSE_ID !== '';
 export const GROW_LIVE = GROW_SITE_ID !== '';
 export const MEDIAVINE_LIVE = AD_NETWORK === 'mediavine' && MEDIAVINE_ID !== '';
 
 /** Anything that sets a cookie or an ad identifier is live. Drives the policy. */
 export const TRACKING_LIVE = ADS_LIVE || ANALYTICS_LIVE || GROW_LIVE;
-
-/** A consent tool is actually on the page. Both remaining networks ship their
- *  own, so this is simply whether either is running. /privacy/ uses it to
- *  decide whether it may offer a "reopen the banner" control, which must never
- *  be shown when there is no banner to reopen. */
-export const CONSENT_TOOL_LIVE = EZOIC_LIVE || MEDIAVINE_LIVE;
+/** Google's CMP is keyed to the publisher ID, so it cannot load without one. */
+export const GOOGLE_CMP_LIVE = USE_GOOGLE_CMP && ADSENSE_ID !== '';
 
 /** Date the privacy policy last materially changed. */
-export const POLICY_EFFECTIVE = '2026-09-12';
+export const POLICY_EFFECTIVE = '2026-12-24';
