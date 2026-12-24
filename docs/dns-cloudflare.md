@@ -1,5 +1,15 @@
 # DNS moved to Cloudflare, 2026-12-04
 
+> **Update, 2026-12-24: Ezoic was dropped and AdSense restored.** The
+> `/ads.txt` Redirect Rule described below is **disabled**, not deleted, so
+> `/ads.txt` is served from this repo again and AdSense reads the publisher
+> line rather than Ezoic's sellers. Re-enabling it is one toggle in the
+> Cloudflare dashboard if Ezoic ever comes back. Everything else here still
+> holds: DNS is on Cloudflare, hosting is still GitHub Pages, the apex stays
+> proxied, and the mail records are unchanged. The reason the move happened is
+> now historical, but the zone snapshot and the Dynadot mail-record trap below
+> are the parts worth keeping.
+
 Hosting did not move. GitHub Pages still builds and serves the site. Only the
 nameservers changed, and the apex is now proxied through Cloudflare so that
 edge rules apply. `docs/migrate-to-cloudflare.md` describes a different and
@@ -28,7 +38,7 @@ moving DNS.
 | Apex + www | **Proxied** (required for Redirect Rules to fire) |
 | Everything else | DNS only |
 
-Redirect Rule, 1 of 10 used:
+Redirect Rule, 1 of 10 used (**disabled since 2026-12-24**):
 
 ```
 http.request.uri.path eq "/ads.txt"
