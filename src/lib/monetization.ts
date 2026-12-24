@@ -114,4 +114,4 @@ export const TRACKING_LIVE = ADS_LIVE || ANALYTICS_LIVE || GROW_LIVE;
 export const GOOGLE_CMP_LIVE = USE_GOOGLE_CMP && ADSENSE_ID !== '';
 
 /** Date the privacy policy last materially changed. */
-export const POLICY_EFFECTIVE = '2026-09-12';
+export const POLICY_EFFECTIVE = '2026-12-24';
